@@ -2,10 +2,10 @@
   "slug": "element",
   "name": "Element",
   "source": "https://element.io",
-  "capturedAt": "2026-10-23T15:22:12.456Z",
+  "capturedAt": "2026-12-02T10:33:23.961Z",
   "alt": "Screenshot of the Element website",
   "pageTitle": "Element | Secure collaboration and messaging",
-  "pageDescription": "Element is a Matrix-based end-to-end encrypted messenger and secure collaboration app. It’s decentralised for digital sovereign self-hosting, or through a hosting service such as Element Matrix Services. Element operates on the open Matrix network to provide interoperability and easy connections.",
+  "pageDescription": "Element is a Matrix-based, end-to-end encrypted messenger and collaboration app, self-hosted for digital sovereignty and interoperable over the Matrix network.",
   "shot": {
     "480": "assets/tools/element/shot-480.webp",
     "960": "assets/tools/element/shot-960.webp",

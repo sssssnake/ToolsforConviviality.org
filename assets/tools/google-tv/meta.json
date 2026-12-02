@@ -1,0 +1,27 @@
+{
+  "slug": "google-tv",
+  "name": "Google TV",
+  "source": "https://tv.google",
+  "capturedAt": "2026-12-02T10:54:53.075Z",
+  "alt": "Screenshot of the Google TV website",
+  "pageTitle": "Google TV | Everything you stream. All on one screen.",
+  "pageDescription": "Meet Google TV, now with Gemini. It’s the smart TV experience that actually gets you—learning your tastes to recommend entertainment you’ll love and organizing it all in one place.",
+  "icon": {
+    "128": "assets/tools/google-tv/icon-128.webp",
+    "256": "assets/tools/google-tv/icon-256.webp",
+    "from": "https://www.gstatic.com/marketing-cms/assets/images/be/20/b34d364b4d68916b857d67139ab6/icon.png=s180",
+    "sourceWidth": 64,
+    "scalable": false,
+    "lowRes": true
+  },
+  "social": {
+    "600": "assets/tools/google-tv/social-600.webp",
+    "1200": "assets/tools/google-tv/social-1200.webp",
+    "from": "https://www.gstatic.com/marketing-cms/assets/images/7e/eb/cdd68f9e48bab8154d299ff56b1e/image-2.webp=n-w1440-h755-fcrop64=1,00000987fffff6b6-rw"
+  },
+  "color": "#080808",
+  "colorFrom": "icon",
+  "notes": [
+    "screenshot skipped by override"
+  ]
+}

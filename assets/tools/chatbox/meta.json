@@ -2,7 +2,7 @@
   "slug": "chatbox",
   "name": "Chatbox",
   "source": "https://github.com/chatboxai/chatbox",
-  "capturedAt": "2026-10-30T21:42:40.950Z",
+  "capturedAt": "2026-12-02T10:52:09.177Z",
   "alt": "Screenshot of the Chatbox website",
   "pageTitle": "GitHub - chatboxai/chatbox: Powerful AI Client · GitHub",
   "pageDescription": "Powerful AI Client. Contribute to chatboxai/chatbox development by creating an account on GitHub.",
@@ -25,7 +25,7 @@
   "social": {
     "600": "assets/tools/chatbox/social-600.webp",
     "1200": "assets/tools/chatbox/social-1200.webp",
-    "from": "https://opengraph.githubassets.com/a74d5c5ef1da372063cb05482ee8c48784b70b5309cb6b317548b2bd5481b675/chatboxai/chatbox"
+    "from": "https://opengraph.githubassets.com/7a8323933c714e39ab9abe76b06e7f23f8c2ad07e45c6288b97e910c4aeba5e5/chatboxai/chatbox"
   },
   "color": "#1e2327",
   "colorFrom": "theme-color",

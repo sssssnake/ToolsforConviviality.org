@@ -2,7 +2,7 @@
   "slug": "espeak-ng",
   "name": "eSpeak NG",
   "source": "https://github.com/espeak-ng/espeak-ng",
-  "capturedAt": "2026-10-30T21:43:33.566Z",
+  "capturedAt": "2026-12-02T10:52:48.987Z",
   "alt": "Screenshot of the eSpeak NG website",
   "pageTitle": "GitHub - espeak-ng/espeak-ng: eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents. · GitHub",
   "pageDescription": "eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents. - espeak-ng/espeak-ng",
@@ -25,7 +25,7 @@
   "social": {
     "600": "assets/tools/espeak-ng/social-600.webp",
     "1200": "assets/tools/espeak-ng/social-1200.webp",
-    "from": "https://opengraph.githubassets.com/c700bd18f4a1ec169e15ff6b2c0e45d7197a650dcc055f14cf4dc685a3fc406f/espeak-ng/espeak-ng"
+    "from": "https://opengraph.githubassets.com/e531cddabb9802e59840914661da4c00392d8f640b23328d8a6305cb99d27c3b/espeak-ng/espeak-ng"
   },
   "color": "#1e2327",
   "colorFrom": "theme-color",

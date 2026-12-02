@@ -2,10 +2,10 @@
   "slug": "opencode",
   "name": "OpenCode",
   "source": "https://opencode.ai",
-  "capturedAt": "2026-10-30T21:41:16.175Z",
+  "capturedAt": "2026-12-02T10:51:04.747Z",
   "alt": "Screenshot of the OpenCode website",
-  "pageTitle": "OpenCode | The open source AI coding agent",
-  "pageDescription": "OpenCode - The open source coding agent.",
+  "pageTitle": "OpenCode | The open source coding agent for any model",
+  "pageDescription": "OpenCode is the open source coding agent that works where you do. Connect AI models from 200+ providers, including Claude, GPT and Gemini, or start free.",
   "shot": {
     "480": "assets/tools/opencode/shot-480.webp",
     "960": "assets/tools/opencode/shot-960.webp",
@@ -26,9 +26,9 @@
   "social": {
     "600": "assets/tools/opencode/social-600.webp",
     "1200": "assets/tools/opencode/social-1200.webp",
-    "from": "https://opencode.ai/social-share.png"
+    "from": "https://opencode.ai/files/site/og/home-98637499f6.png"
   },
-  "color": "#f8f8f8",
-  "colorFrom": "icon",
+  "color": "#fbfbfb",
+  "colorFrom": "theme-color",
   "notes": []
 }

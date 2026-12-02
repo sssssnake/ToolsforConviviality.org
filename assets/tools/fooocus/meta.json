@@ -2,7 +2,7 @@
   "slug": "fooocus",
   "name": "Fooocus",
   "source": "https://github.com/lllyasviel/Fooocus",
-  "capturedAt": "2026-10-30T07:31:17.715Z",
+  "capturedAt": "2026-12-02T10:46:41.588Z",
   "alt": "Screenshot of the Fooocus website",
   "pageTitle": "GitHub - lllyasviel/Fooocus: Focus on prompting and generating · GitHub",
   "pageDescription": "Focus on prompting and generating. Contribute to lllyasviel/Fooocus development by creating an account on GitHub.",
@@ -25,7 +25,7 @@
   "social": {
     "600": "assets/tools/fooocus/social-600.webp",
     "1200": "assets/tools/fooocus/social-1200.webp",
-    "from": "https://opengraph.githubassets.com/4998ce633763eb7466572ce0e5a2056338f9ca569f786a2b6102200777618824/lllyasviel/Fooocus"
+    "from": "https://opengraph.githubassets.com/88310bd6d077285b257e5a8180a33c391e82a6ef8959416907b0a82fb6e3ab1a/lllyasviel/Fooocus"
   },
   "color": "#1e2327",
   "colorFrom": "theme-color",

@@ -2,7 +2,7 @@
   "slug": "libreoffice",
   "name": "LibreOffice",
   "source": "https://www.libreoffice.org",
-  "capturedAt": "2026-10-30T07:29:50.666Z",
+  "capturedAt": "2026-12-02T10:43:49.651Z",
   "alt": "Screenshot of the LibreOffice website",
   "pageTitle": "Free and private office suite, no forced AI — LibreOffice",
   "pageDescription": "LibreOffice is a free office suite",
@@ -23,6 +23,11 @@
     "sourceWidth": 32,
     "scalable": false,
     "lowRes": true
+  },
+  "social": {
+    "600": "assets/tools/libreoffice/social-600.webp",
+    "1200": "assets/tools/libreoffice/social-1200.webp",
+    "from": "https://af.libreoffice.org/media/libo-symbol-opengraph.png"
   },
   "color": "#f8f8f8",
   "colorFrom": "icon",

@@ -2,10 +2,10 @@
   "slug": "kindle",
   "name": "Amazon Kindle",
   "source": "https://www.amazon.com/kindle",
-  "capturedAt": "2026-10-30T07:26:33.753Z",
+  "capturedAt": "2026-12-02T10:35:08.144Z",
   "alt": "Screenshot of the Amazon Kindle website",
-  "pageTitle": "Kindle E-Readers - Read, Write & Create on a Glare-Free Display | Amazon.com",
-  "pageDescription": "Discover the Kindle lineup—purpose-built for reading, writing, and deep focus. Glare-free displays, weeks of battery life, and AI-powered tools. Buy your Kindle today!",
+  "pageTitle": null,
+  "pageDescription": null,
   "iconFallback": true,
   "icon": {
     "128": "assets/tools/kindle/icon-128.webp",

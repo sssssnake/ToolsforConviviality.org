@@ -1,0 +1,34 @@
+{
+  "slug": "webos-ose",
+  "name": "webOS Open Source Edition",
+  "source": "https://www.webosose.org",
+  "capturedAt": "2026-12-02T10:54:29.799Z",
+  "alt": "Screenshot of the webOS Open Source Edition website",
+  "pageTitle": "webOS Open Source Edition",
+  "pageDescription": "News webOS OSE 2.28.0 has been released! On-ramp to the Future of Smart Devices Driven by webOS Open Source Edition, the open-source software platform built for smart and connected devices of tomorrow.\nVersatile Software Platform for Open Innovation Join the ride and bring your ideas to life with webOS Open Source Edition.\nLearn more\nBest of both worlds — web and native technologies Supports rapidly changing web technologies as well as powerful native technologies including Qt.",
+  "shot": {
+    "480": "assets/tools/webos-ose/shot-480.webp",
+    "960": "assets/tools/webos-ose/shot-960.webp",
+    "1600": "assets/tools/webos-ose/shot-1600.webp"
+  },
+  "mobile": {
+    "390": "assets/tools/webos-ose/mobile-390.webp",
+    "780": "assets/tools/webos-ose/mobile-780.webp"
+  },
+  "icon": {
+    "128": "assets/tools/webos-ose/icon-128.webp",
+    "256": "assets/tools/webos-ose/icon-256.webp",
+    "from": "https://www.webosose.org/favicons/android-192x192.png",
+    "sourceWidth": 192,
+    "scalable": false,
+    "lowRes": false
+  },
+  "social": {
+    "600": "assets/tools/webos-ose/social-600.webp",
+    "1200": "assets/tools/webos-ose/social-1200.webp",
+    "from": "https://www.webosose.org/images/webOS_OSE_logo.jpg"
+  },
+  "color": "#f8f8f8",
+  "colorFrom": "icon",
+  "notes": []
+}

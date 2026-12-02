@@ -2,10 +2,10 @@
   "slug": "nanoclaw",
   "name": "NanoClaw",
   "source": "https://github.com/qwibitai/nanoclaw",
-  "capturedAt": "2026-10-30T21:44:41.225Z",
+  "capturedAt": "2026-12-02T10:53:41.010Z",
   "alt": "Screenshot of the NanoClaw website",
-  "pageTitle": "GitHub - nanocoai/nanoclaw: A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has memory, scheduled jobs, and runs directly on Anthropic's Agents SDK · GitHub",
-  "pageDescription": "A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has memory, scheduled jobs, and runs directly on Anthropic's Agents SDK - nanocoai/nanoclaw",
+  "pageTitle": "GitHub - nanocoai/nanoclaw: Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. · GitHub",
+  "pageDescription": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. - nanocoai/nanoclaw",
   "shot": {
     "480": "assets/tools/nanoclaw/shot-480.webp",
     "960": "assets/tools/nanoclaw/shot-960.webp",
@@ -25,7 +25,7 @@
   "social": {
     "600": "assets/tools/nanoclaw/social-600.webp",
     "1200": "assets/tools/nanoclaw/social-1200.webp",
-    "from": "https://repository-images.githubusercontent.com/1146738089/83c0975f-09b4-4452-8c80-c5fee3521005"
+    "from": "https://repository-images.githubusercontent.com/1146738089/3752deac-0505-42d1-b786-0d033bedd6ee"
   },
   "color": "#1e2327",
   "colorFrom": "theme-color",

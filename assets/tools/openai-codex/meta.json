@@ -2,7 +2,7 @@
   "slug": "openai-codex",
   "name": "OpenAI Codex",
   "source": "https://github.com/openai/codex",
-  "capturedAt": "2026-10-30T21:44:19.890Z",
+  "capturedAt": "2026-12-02T10:53:22.520Z",
   "alt": "Screenshot of the OpenAI Codex website",
   "pageTitle": "GitHub - openai/codex: Lightweight coding agent that runs in your terminal · GitHub",
   "pageDescription": "Lightweight coding agent that runs in your terminal - openai/codex",
@@ -16,7 +16,7 @@
   "social": {
     "600": "assets/tools/openai-codex/social-600.webp",
     "1200": "assets/tools/openai-codex/social-1200.webp",
-    "from": "https://opengraph.githubassets.com/d140652eba3a2427a96603752364569248026b99ff69c8ff9b09f4cc4d623986/openai/codex"
+    "from": "https://opengraph.githubassets.com/08b4752ed04aafb302c6bdd5ede71cf0ca0cf17a201eca1b6c8f63443b967395/openai/codex"
   },
   "color": "#1e2327",
   "colorFrom": "theme-color",

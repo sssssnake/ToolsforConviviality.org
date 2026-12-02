@@ -2,10 +2,10 @@
   "slug": "artcraft",
   "name": "ArtCraft",
   "source": "https://getartcraft.com",
-  "capturedAt": "2026-10-23T15:21:46.381Z",
+  "capturedAt": "2026-12-02T10:30:56.326Z",
   "alt": "Screenshot of the ArtCraft website",
-  "pageTitle": "ArtCraft — Controllable AI for Artists",
-  "pageDescription": "ArtCraft is the open-source desktop app for generating AI video and images — built for artists who want real control.",
+  "pageTitle": "ArtCraft - Capable open source tools",
+  "pageDescription": "ArtCraft builds capable open source tools: seventeen native Crafting Apps and ArtCraft Studio, our AI image and video app.",
   "shot": {
     "480": "assets/tools/artcraft/shot-480.webp",
     "960": "assets/tools/artcraft/shot-960.webp",

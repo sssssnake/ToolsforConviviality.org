@@ -2,7 +2,7 @@
   "slug": "ente",
   "name": "Ente Photos",
   "source": "https://ente.io",
-  "capturedAt": "2026-10-23T10:12:45.694Z",
+  "capturedAt": "2026-12-02T10:27:31.340Z",
   "alt": "Screenshot of the Ente Photos website",
   "pageTitle": "Ente Photos: Store and share your photos with absolute privacy",
   "pageDescription": "Ente Photos is the private, secure photo storage app with end-to-end encryption. Cross-platform, open source, and self-hostable. Start with 10GB free.",
@@ -28,7 +28,7 @@
     "1200": "assets/tools/ente/social-1200.webp",
     "from": "https://ente.com/assets/preview.99NhZcqA.png"
   },
-  "color": "#08b828",
+  "color": "#f8f8f8",
   "colorFrom": "icon",
   "notes": []
 }

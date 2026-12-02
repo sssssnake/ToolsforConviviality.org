@@ -2,7 +2,7 @@
   "slug": "kokoro",
   "name": "Kokoro",
   "source": "https://huggingface.co/hexgrad/Kokoro-82M",
-  "capturedAt": "2026-10-30T21:43:09.106Z",
+  "capturedAt": "2026-12-02T10:52:31.566Z",
   "alt": "Screenshot of the Kokoro website",
   "pageTitle": "hexgrad/Kokoro-82M · Hugging Face",
   "pageDescription": "Text-to-Speech model. Download, explore files and run it on Hugging Face.",
@@ -32,7 +32,6 @@
   "color": "#f8d818",
   "colorFrom": "icon",
   "notes": [
-    "dismissed banner with button:has-text(\"Dismiss\")",
     "no usable icon found (an .ico favicon alone can't be converted)",
     "icon taken from the favicon service"
   ]

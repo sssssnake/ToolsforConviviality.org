@@ -2,10 +2,10 @@
   "slug": "gutenberg",
   "name": "Project Gutenberg",
   "source": "https://www.gutenberg.org",
-  "capturedAt": "2026-10-30T07:25:20.251Z",
+  "capturedAt": "2026-12-02T10:32:14.002Z",
   "alt": "Screenshot of the Project Gutenberg website",
-  "pageTitle": "Free eBooks | Project Gutenberg",
-  "pageDescription": "Project Gutenberg is a library of over 75,000 free eBooks. Choose from ebook formats or read online. No fees, no registration, no ads.",
+  "pageTitle": "Temporarily Down for Maintenance",
+  "pageDescription": null,
   "shot": {
     "480": "assets/tools/gutenberg/shot-480.webp",
     "960": "assets/tools/gutenberg/shot-960.webp",
@@ -16,11 +16,6 @@
     "780": "assets/tools/gutenberg/mobile-780.webp"
   },
   "iconFallback": true,
-  "social": {
-    "600": "assets/tools/gutenberg/social-600.webp",
-    "1200": "assets/tools/gutenberg/social-1200.webp",
-    "from": "https://www.gutenberg.org/gutenberg/pg-logo-144x144.png"
-  },
   "color": null,
   "notes": [
     "no usable icon found (an .ico favicon alone can't be converted)"

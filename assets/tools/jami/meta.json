@@ -2,7 +2,7 @@
   "slug": "jami",
   "name": "Jami",
   "source": "https://jami.net",
-  "capturedAt": "2026-10-30T21:19:45.525Z",
+  "capturedAt": "2026-12-02T10:50:29.868Z",
   "alt": "Screenshot of the Jami website",
   "pageTitle": "Jami",
   "pageDescription": "Jami - the distributed and open source communication platform",
@@ -18,7 +18,7 @@
   "icon": {
     "128": "assets/tools/jami/icon-128.webp",
     "256": "assets/tools/jami/icon-256.webp",
-    "from": "https://jami.net/assets/images/favicon/favicon-196x196.webp?v=ed9bc88102",
+    "from": "https://jami.net/assets/images/favicon/favicon-196x196.webp?v=fc339acdac",
     "sourceWidth": 196,
     "scalable": false,
     "lowRes": false

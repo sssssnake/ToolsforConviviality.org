@@ -2,10 +2,10 @@
   "slug": "blender",
   "name": "Blender",
   "source": "https://www.blender.org",
-  "capturedAt": "2026-10-23T15:21:01.584Z",
+  "capturedAt": "2026-12-02T10:30:03.642Z",
   "alt": "Screenshot of the Blender website",
-  "pageTitle": "Blender - The Free and Open Source 3D Creation Software — blender.org",
-  "pageDescription": "The Freedom to Create",
+  "pageTitle": "Just a moment...",
+  "pageDescription": null,
   "shot": {
     "480": "assets/tools/blender/shot-480.webp",
     "960": "assets/tools/blender/shot-960.webp",
@@ -18,16 +18,12 @@
   "icon": {
     "128": "assets/tools/blender/icon-128.webp",
     "256": "assets/tools/blender/icon-256.webp",
-    "svg": "assets/tools/blender/icon.svg",
-    "from": "https://www.blender.org/wp-content/themes/bthree/assets/icons/favicon.svg",
-    "scalable": true
+    "from": "data:image/png;base64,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",
+    "sourceWidth": 64,
+    "scalable": false,
+    "lowRes": true
   },
-  "social": {
-    "600": "assets/tools/blender/social-600.webp",
-    "1200": "assets/tools/blender/social-1200.webp",
-    "from": "https://www.blender.org/wp-content/uploads/2026/07/splash-overgrown-480x270.webp"
-  },
-  "color": "#ed8f31",
-  "colorFrom": "theme-color",
+  "color": "#0898f8",
+  "colorFrom": "icon",
   "notes": []
 }

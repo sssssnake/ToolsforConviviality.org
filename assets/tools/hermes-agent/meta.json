@@ -2,10 +2,10 @@
   "slug": "hermes-agent",
   "name": "Hermes Agent",
   "source": "https://hermes-agent.nousresearch.com",
-  "capturedAt": "2026-10-23T10:57:00.674Z",
+  "capturedAt": "2026-12-02T10:32:48.985Z",
   "alt": "Screenshot of the Hermes Agent website",
-  "pageTitle": "Hermes Agent — Open-Source AI Agent That Grows With You | Nous Research",
-  "pageDescription": "Hermes Agent is the open-source, self-hosted AI agent by Nous Research. Persistent memory, self-created skills, and a messaging gateway for Telegram, Discord, Slack, and more. Download Hermes Desktop for macOS and Windows, or install via terminal on Linux — free under the MIT license.",
+  "pageTitle": "Hermes AI Agent by Nous Research | Official Site",
+  "pageDescription": "The official Hermes Agent from Nous Research. A free, open-source AI agent with memory and skills. Download for Mac, Windows or Linux.",
   "shot": {
     "480": "assets/tools/hermes-agent/shot-480.webp",
     "960": "assets/tools/hermes-agent/shot-960.webp",
@@ -18,7 +18,7 @@
   "icon": {
     "128": "assets/tools/hermes-agent/icon-128.webp",
     "256": "assets/tools/hermes-agent/icon-256.webp",
-    "from": "https://web-assets.nousresearch.com/marketing/91c82c2ded0a59b710de7ade55cd3f5e7df823b8/assets/hermes-agent/icon.png",
+    "from": "https://web-assets.nousresearch.com/marketing/c572462615758b82610db10e358e84f995ca03ed/assets/hermes-agent/icon.png",
     "sourceWidth": 48,
     "scalable": false,
     "lowRes": true
@@ -26,7 +26,7 @@
   "social": {
     "600": "assets/tools/hermes-agent/social-600.webp",
     "1200": "assets/tools/hermes-agent/social-1200.webp",
-    "from": "https://web-assets.nousresearch.com/marketing/91c82c2ded0a59b710de7ade55cd3f5e7df823b8/assets/hermes-agent/og-image.png"
+    "from": "https://web-assets.nousresearch.com/marketing/c572462615758b82610db10e358e84f995ca03ed/assets/hermes-agent/og-image.png"
   },
   "color": "#0000f2",
   "colorFrom": "theme-color",

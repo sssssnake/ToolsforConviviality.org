@@ -2,10 +2,10 @@
   "slug": "linkwarden",
   "name": "Linkwarden",
   "source": "https://linkwarden.app",
-  "capturedAt": "2026-10-23T19:27:04.605Z",
+  "capturedAt": "2026-12-02T10:39:19.740Z",
   "alt": "Screenshot of the Linkwarden website",
-  "pageTitle": "Linkwarden — Bookmarks, Evolved",
-  "pageDescription": "Collect, read, annotate, and fully preserve what matters. Open-source, self-hostable bookmark manager with full-page archival.",
+  "pageTitle": "Linkwarden - Open-Source Collaborative Bookmark Manager",
+  "pageDescription": "Collect, read, annotate, and fully preserve what matters, with AI-powered organization and shared collections.",
   "shot": {
     "480": "assets/tools/linkwarden/shot-480.webp",
     "960": "assets/tools/linkwarden/shot-960.webp",

@@ -2,10 +2,10 @@
   "slug": "kagi",
   "name": "Kagi",
   "source": "https://kagi.com",
-  "capturedAt": "2026-10-23T10:13:03.950Z",
+  "capturedAt": "2026-12-02T10:27:47.729Z",
   "alt": "Screenshot of the Kagi website",
-  "pageTitle": "Kagi - Reclaim the Web & Restore Your Privacy",
-  "pageDescription": "Reclaim the web from clutter. Get ad-free search, private browsing, and powerful tools that respect your data.",
+  "pageTitle": "Kagi Search - Better search results. No ads.",
+  "pageDescription": "Better search results. No ads. We pull from the leading search engines, then re-rank everything and filter out spam.",
   "icon": {
     "128": "assets/tools/kagi/icon-128.webp",
     "256": "assets/tools/kagi/icon-256.webp",

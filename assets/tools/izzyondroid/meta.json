@@ -2,9 +2,9 @@
   "slug": "izzyondroid",
   "name": "IzzyOnDroid",
   "source": "https://apt.izzysoft.de/fdroid/",
-  "capturedAt": "2026-10-23T21:42:21.918Z",
+  "capturedAt": "2026-12-02T10:42:11.386Z",
   "alt": "Screenshot of the IzzyOnDroid website",
-  "pageTitle": "IzzyOnDroid F-Droid Repository",
+  "pageTitle": "IzzyOnDroid Repository",
   "pageDescription": "Applications in this repository are official binaries built by the original application developers, taken from their resp. repositories (mostly Github, GitLab, Codeberg), with additional screening applied. Updates for the apps are usually fetched daily, and you can expect daily index updates.",
   "shot": {
     "480": "assets/tools/izzyondroid/shot-480.webp",

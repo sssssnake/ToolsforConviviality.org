@@ -1,0 +1,30 @@
+{
+  "slug": "flauncher",
+  "name": "FLauncher",
+  "source": "https://github.com/svrooij/flauncher",
+  "capturedAt": "2026-12-02T10:54:37.710Z",
+  "alt": "Screenshot of the FLauncher website",
+  "pageTitle": "GitHub - svrooij/flauncher: Github clone of FLauncher https://gitlab.com/etienn01/flauncher · GitHub",
+  "pageDescription": "Github clone of FLauncher https://gitlab.com/etienn01/flauncher - svrooij/flauncher",
+  "shot": {
+    "480": "assets/tools/flauncher/shot-480.webp",
+    "960": "assets/tools/flauncher/shot-960.webp",
+    "1600": "assets/tools/flauncher/shot-1600.webp"
+  },
+  "mobile": {
+    "390": "assets/tools/flauncher/mobile-390.webp",
+    "780": "assets/tools/flauncher/mobile-780.webp"
+  },
+  "icon": {
+    "128": "assets/tools/flauncher/icon-128.webp",
+    "256": "assets/tools/flauncher/icon-256.webp",
+    "svg": "assets/tools/flauncher/icon.svg",
+    "from": "https://github.githubassets.com/favicons/favicon.svg",
+    "scalable": true
+  },
+  "color": "#1e2327",
+  "colorFrom": "theme-color",
+  "notes": [
+    "social image failed: HTTP 429 for https://opengraph.githubassets.com/e49b15defe8bab37ff635df2ab7868e18db7b46f5c50772569f375d1d173b6a7/svrooij/flauncher"
+  ]
+}

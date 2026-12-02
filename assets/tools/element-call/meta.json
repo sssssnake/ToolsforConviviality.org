@@ -2,7 +2,7 @@
   "slug": "element-call",
   "name": "Element Call",
   "source": "https://github.com/element-hq/element-call",
-  "capturedAt": "2026-10-30T21:19:27.682Z",
+  "capturedAt": "2026-12-02T10:50:13.964Z",
   "alt": "Screenshot of the Element Call website",
   "pageTitle": "GitHub - element-hq/element-call: Group calls powered by Matrix · GitHub",
   "pageDescription": "Group calls powered by Matrix. Contribute to element-hq/element-call development by creating an account on GitHub.",
@@ -25,7 +25,7 @@
   "social": {
     "600": "assets/tools/element-call/social-600.webp",
     "1200": "assets/tools/element-call/social-1200.webp",
-    "from": "https://opengraph.githubassets.com/1a3a8aab19d0f85bd3f7563adfe5516aff0c00bdd3f2b2f091c43deed3908fd5/element-hq/element-call"
+    "from": "https://opengraph.githubassets.com/56a23253be9a02e98efb7873a788a900cce562469c123a04bd13ad3c26c69515/element-hq/element-call"
   },
   "color": "#1e2327",
   "colorFrom": "theme-color",

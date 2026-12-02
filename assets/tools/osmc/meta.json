@@ -1,0 +1,34 @@
+{
+  "slug": "osmc",
+  "name": "OSMC",
+  "source": "https://osmc.tv",
+  "capturedAt": "2026-12-02T10:54:11.425Z",
+  "alt": "Screenshot of the OSMC website",
+  "pageTitle": "OSMC",
+  "pageDescription": "OSMC is a free and open source media center built for the people, by the people.",
+  "shot": {
+    "480": "assets/tools/osmc/shot-480.webp",
+    "960": "assets/tools/osmc/shot-960.webp",
+    "1600": "assets/tools/osmc/shot-1600.webp"
+  },
+  "mobile": {
+    "390": "assets/tools/osmc/mobile-390.webp",
+    "780": "assets/tools/osmc/mobile-780.webp"
+  },
+  "icon": {
+    "128": "assets/tools/osmc/icon-128.webp",
+    "256": "assets/tools/osmc/icon-256.webp",
+    "from": "https://osmc.tv/assets/img/logo/logo2-b.png?v=973b365398",
+    "sourceWidth": 300,
+    "scalable": false,
+    "lowRes": false
+  },
+  "social": {
+    "600": "assets/tools/osmc/social-600.webp",
+    "1200": "assets/tools/osmc/social-1200.webp",
+    "from": "https://osmc.tv/assets/img/osmc_meta.png?v=973b365398"
+  },
+  "color": "#183848",
+  "colorFrom": "icon",
+  "notes": []
+}

@@ -2,7 +2,7 @@
   "slug": "adobe-creative-cloud",
   "name": "Adobe Creative Cloud",
   "source": "https://www.adobe.com/creativecloud.html",
-  "capturedAt": "2026-10-30T07:26:43.604Z",
+  "capturedAt": "2026-12-02T10:35:16.362Z",
   "alt": "Screenshot of the Adobe Creative Cloud website",
   "pageTitle": "Access Denied",
   "pageDescription": null,
@@ -15,7 +15,7 @@
     "scalable": false,
     "lowRes": false
   },
-  "color": "#f8f8f8",
+  "color": "#e80808",
   "colorFrom": "icon",
   "notes": [
     "screenshot skipped by override",

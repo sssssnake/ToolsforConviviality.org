@@ -1,785 +1,1044 @@
 {
-  "startedAt": "2026-11-17T11:13:30.656Z",
-  "captured": [],
-  "skipped": [
+  "startedAt": "2026-12-02T10:26:48.695Z",
+  "captured": [
     {
       "slug": "localsend",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "netnewswire",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "comaps",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "syncthing",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "obsidian",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "ente",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "cryptpad",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "kagi",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override"
+      ]
     },
     {
       "slug": "bitwarden",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "photomosh",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "ferdium",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "arena",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "zotero",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "kiwix",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "keepassxc",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "joplin",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "krita",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "inkscape",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "gimp",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "penpot",
-      "reason": "recent"
+      "notes": [
+        "dismissed banner with button:has-text(\"Reject all\")",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "blender",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "darktable",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)"
+      ]
     },
     {
       "slug": "kdenlive",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "comfyui",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "artcraft",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "affinity",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override"
+      ]
     },
     {
       "slug": "excalidraw",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "cryptomator",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "freshrss",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "calibre",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "standard-ebooks",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "gutenberg",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)"
+      ]
     },
     {
       "slug": "koreader",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "audiobookshelf",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "deltachat",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "openclaw",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "hermes-agent",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "microsoft-word",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "whatsapp",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override"
+      ]
     },
     {
       "slug": "gmail",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override"
+      ]
     },
     {
       "slug": "signal",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "element",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "thunderbird",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "proton-mail",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "tuta",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "ollama",
-      "reason": "recent"
+      "notes": [
+        "icon failed: HTTP 404 for https://ollama.com/public/android-chrome-icon-512x512.png",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "jan",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "goose",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "chatgpt",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override"
+      ]
     },
     {
       "slug": "claude",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "google-drive",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "google-maps",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override"
+      ]
     },
     {
       "slug": "google-search",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "google-photos",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override"
+      ]
     },
     {
       "slug": "kindle",
-      "reason": "recent"
-    },
-    {
-      "slug": "pinterest",
-      "reason": "robots.txt disallows"
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "google-password-manager",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)"
+      ]
     },
     {
       "slug": "adobe-creative-cloud",
-      "reason": "recent"
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "openstreetmap",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "osmand",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "immich",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "proton-pass",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "mastodon",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "pixelfed",
-      "reason": "recent"
+      "notes": []
     },
     {
       "slug": "loops",
-      "reason": "recent"
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
     },
     {
       "slug": "peertube",
-      "reason": "recent"
+      "notes": []
+    },
+    {
+      "slug": "tiktok",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "ref-andrewism",
+      "notes": [
+        "screenshot skipped by override",
+        "manifest unreadable: fetch failed"
+      ]
+    },
+    {
+      "slug": "ref-krycho",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "ref-wikipedia",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "nextcloud",
+      "notes": [
+        "dismissed banner with button:has-text(\"Reject all\")"
+      ]
+    },
+    {
+      "slug": "pairdrop",
+      "notes": [
+        "dismissed banner with button:has-text(\"Decline\")",
+        "social image failed: Input buffer has corrupt header: glib: XML parse error: Error domain 1 code 26 on line 277 column 56 of data: Entity 'nbsp' not defined"
+      ]
+    },
+    {
+      "slug": "searxng",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "favicon fallback failed: HTTP 404 for https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fdocs.searxng.org&size=256"
+      ]
+    },
+    {
+      "slug": "organic-maps",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "transportr",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "logseq",
+      "notes": []
+    },
+    {
+      "slug": "notesnook",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "photoprism",
+      "notes": []
+    },
+    {
+      "slug": "piwigo",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)"
+      ]
+    },
+    {
+      "slug": "digikam",
+      "notes": []
+    },
+    {
+      "slug": "gmic",
+      "notes": []
+    },
+    {
+      "slug": "rawtherapee",
+      "notes": [
+        "manifest unreadable: HTTP 404 for https://rawtherapee.com/site.webmanifest",
+        "icon failed: HTTP 404 for https://rawtherapee.com/icon.png"
+      ]
+    },
+    {
+      "slug": "shotcut",
+      "notes": []
+    },
+    {
+      "slug": "obs-studio",
+      "notes": []
+    },
+    {
+      "slug": "keepassdx",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)"
+      ]
+    },
+    {
+      "slug": "pass",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "favicon fallback failed: HTTP 404 for https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fwww.passwordstore.org&size=256"
+      ]
+    },
+    {
+      "slug": "linkwarden",
+      "notes": []
+    },
+    {
+      "slug": "wallabag",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "simplex",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)"
+      ]
+    },
+    {
+      "slug": "briar",
+      "notes": []
+    },
+    {
+      "slug": "bluesky",
+      "notes": []
+    },
+    {
+      "slug": "posteo",
+      "notes": []
+    },
+    {
+      "slug": "snapchat",
+      "notes": [
+        "screenshot skipped by override",
+        "icon failed: HTTP 404 for https://www.snapchat.com/favicon.svg",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "mojeek",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "marginalia",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "miniflux",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "feedbin",
+      "notes": []
+    },
+    {
+      "slug": "newsboat",
+      "notes": []
+    },
+    {
+      "slug": "google-news",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "firefox",
+      "notes": []
+    },
+    {
+      "slug": "tor-browser",
+      "notes": []
+    },
+    {
+      "slug": "librewolf",
+      "notes": []
+    },
+    {
+      "slug": "mullvad-browser",
+      "notes": []
+    },
+    {
+      "slug": "ladybird",
+      "notes": []
+    },
+    {
+      "slug": "f-droid",
+      "notes": []
+    },
+    {
+      "slug": "obtainium",
+      "notes": []
+    },
+    {
+      "slug": "aurora-store",
+      "notes": []
+    },
+    {
+      "slug": "izzyondroid",
+      "notes": []
+    },
+    {
+      "slug": "flathub",
+      "notes": []
+    },
+    {
+      "slug": "jellyfin",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "navidrome",
+      "notes": []
+    },
+    {
+      "slug": "mpv",
+      "notes": []
+    },
+    {
+      "slug": "funkwhale",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "home-assistant",
+      "notes": []
+    },
+    {
+      "slug": "esphome",
+      "notes": []
+    },
+    {
+      "slug": "zigbee2mqtt",
+      "notes": []
+    },
+    {
+      "slug": "pi-hole",
+      "notes": []
+    },
+    {
+      "slug": "openhab",
+      "notes": []
+    },
+    {
+      "slug": "libreoffice",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "onlyoffice",
+      "notes": []
+    },
+    {
+      "slug": "collabora-online",
+      "notes": []
+    },
+    {
+      "slug": "etherpad",
+      "notes": [
+        "dismissed banner with button:has-text(\"Decline\")",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "gnumeric",
+      "notes": []
+    },
+    {
+      "slug": "tiddlywiki",
+      "notes": []
+    },
+    {
+      "slug": "anki",
+      "notes": []
+    },
+    {
+      "slug": "datasette",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "chrome",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "google-play",
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "spotify",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "amazon-alexa",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "microsoft-365",
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "kodi",
+      "notes": [
+        "manifest unreadable: HTTP 403 for https://kodi.tv/manifest.webmanifest"
+      ]
+    },
+    {
+      "slug": "newpipe",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "freetube",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "strawberry",
+      "notes": []
+    },
+    {
+      "slug": "mopidy",
+      "notes": []
+    },
+    {
+      "slug": "ampache",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "favicon fallback failed: HTTP 404 for https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fampache.org&size=256"
+      ]
+    },
+    {
+      "slug": "youtube",
+      "notes": [
+        "screenshot skipped by override",
+        "manifest unreadable: fetch failed"
+      ]
+    },
+    {
+      "slug": "ai-horde",
+      "notes": []
+    },
+    {
+      "slug": "fooocus",
+      "notes": []
+    },
+    {
+      "slug": "invokeai",
+      "notes": []
+    },
+    {
+      "slug": "draw-things",
+      "notes": []
+    },
+    {
+      "slug": "adobe-firefly",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "midjourney",
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "handy",
+      "notes": []
+    },
+    {
+      "slug": "buzz",
+      "notes": []
+    },
+    {
+      "slug": "vibe",
+      "notes": []
+    },
+    {
+      "slug": "speech-note",
+      "notes": []
+    },
+    {
+      "slug": "voiceink",
+      "notes": []
+    },
+    {
+      "slug": "otter",
+      "notes": [
+        "dismissed banner with button:has-text(\"Reject all\")",
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "firefox-translations",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "libretranslate",
+      "notes": [
+        "dismissed banner with button:has-text(\"Close\")",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "argos-translate",
+      "notes": []
+    },
+    {
+      "slug": "translate-locally",
+      "notes": []
+    },
+    {
+      "slug": "lingva",
+      "notes": []
+    },
+    {
+      "slug": "google-translate",
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "radicale",
+      "notes": []
+    },
+    {
+      "slug": "baikal",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "davx5",
+      "notes": []
+    },
+    {
+      "slug": "fossify-calendar",
+      "notes": []
+    },
+    {
+      "slug": "etar",
+      "notes": []
+    },
+    {
+      "slug": "proton-calendar",
+      "notes": []
+    },
+    {
+      "slug": "google-calendar",
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "jitsi-meet",
+      "notes": []
+    },
+    {
+      "slug": "bigbluebutton",
+      "notes": []
+    },
+    {
+      "slug": "element-call",
+      "notes": []
+    },
+    {
+      "slug": "galene",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "favicon fallback failed: HTTP 404 for https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https%3A%2F%2Fgalene.org&size=256"
+      ]
+    },
+    {
+      "slug": "jami",
+      "notes": []
+    },
+    {
+      "slug": "zoom",
+      "notes": [
+        "screenshot skipped by override",
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "aider",
+      "notes": []
+    },
+    {
+      "slug": "cline",
+      "notes": []
+    },
+    {
+      "slug": "opencode",
+      "notes": []
+    },
+    {
+      "slug": "kilo-code",
+      "notes": []
+    },
+    {
+      "slug": "zed",
+      "notes": []
+    },
+    {
+      "slug": "github-copilot",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "anythingllm",
+      "notes": []
+    },
+    {
+      "slug": "librechat",
+      "notes": []
+    },
+    {
+      "slug": "open-webui",
+      "notes": []
+    },
+    {
+      "slug": "chatbox",
+      "notes": []
+    },
+    {
+      "slug": "khoj",
+      "notes": []
+    },
+    {
+      "slug": "piper",
+      "notes": []
+    },
+    {
+      "slug": "kokoro",
+      "notes": [
+        "no usable icon found (an .ico favicon alone can't be converted)",
+        "icon taken from the favicon service"
+      ]
+    },
+    {
+      "slug": "chatterbox",
+      "notes": []
+    },
+    {
+      "slug": "espeak-ng",
+      "notes": []
+    },
+    {
+      "slug": "sherpatts",
+      "notes": []
+    },
+    {
+      "slug": "elevenlabs",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "open-interpreter",
+      "notes": []
+    },
+    {
+      "slug": "openai-codex",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "claude-code",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    },
+    {
+      "slug": "nanobot",
+      "notes": []
+    },
+    {
+      "slug": "nanoclaw",
+      "notes": []
+    },
+    {
+      "slug": "ironclaw",
+      "notes": []
+    },
+    {
+      "slug": "moltis",
+      "notes": []
+    },
+    {
+      "slug": "libreelec",
+      "notes": [
+        "dismissed banner with button:has-text(\"Close\")"
+      ]
+    },
+    {
+      "slug": "osmc",
+      "notes": []
+    },
+    {
+      "slug": "plasma-bigscreen",
+      "notes": []
+    },
+    {
+      "slug": "webos-ose",
+      "notes": []
+    },
+    {
+      "slug": "flauncher",
+      "notes": [
+        "social image failed: HTTP 429 for https://opengraph.githubassets.com/e49b15defe8bab37ff635df2ab7868e18db7b46f5c50772569f375d1d173b6a7/svrooij/flauncher"
+      ]
+    },
+    {
+      "slug": "jellyfin-androidtv",
+      "notes": []
+    },
+    {
+      "slug": "google-tv",
+      "notes": [
+        "screenshot skipped by override"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "slug": "pinterest",
+      "reason": "robots.txt disallows"
     },
     {
       "slug": "instagram",
       "reason": "recent"
     },
     {
-      "slug": "tiktok",
-      "reason": "recent"
-    },
-    {
-      "slug": "ref-andrewism",
-      "reason": "recent"
-    },
-    {
-      "slug": "ref-krycho",
-      "reason": "recent"
-    },
-    {
-      "slug": "ref-wikipedia",
-      "reason": "recent"
-    },
-    {
-      "slug": "nextcloud",
-      "reason": "recent"
-    },
-    {
-      "slug": "pairdrop",
-      "reason": "recent"
-    },
-    {
-      "slug": "searxng",
-      "reason": "recent"
-    },
-    {
-      "slug": "organic-maps",
-      "reason": "recent"
-    },
-    {
-      "slug": "transportr",
-      "reason": "recent"
-    },
-    {
-      "slug": "logseq",
-      "reason": "recent"
-    },
-    {
-      "slug": "notesnook",
-      "reason": "recent"
-    },
-    {
-      "slug": "photoprism",
-      "reason": "recent"
-    },
-    {
-      "slug": "piwigo",
-      "reason": "recent"
-    },
-    {
-      "slug": "digikam",
-      "reason": "recent"
-    },
-    {
-      "slug": "gmic",
-      "reason": "recent"
-    },
-    {
-      "slug": "rawtherapee",
-      "reason": "recent"
-    },
-    {
-      "slug": "shotcut",
-      "reason": "recent"
-    },
-    {
-      "slug": "obs-studio",
-      "reason": "recent"
-    },
-    {
-      "slug": "keepassdx",
-      "reason": "recent"
-    },
-    {
-      "slug": "pass",
-      "reason": "recent"
-    },
-    {
-      "slug": "linkwarden",
-      "reason": "recent"
-    },
-    {
-      "slug": "wallabag",
-      "reason": "recent"
-    },
-    {
-      "slug": "simplex",
-      "reason": "recent"
-    },
-    {
-      "slug": "briar",
-      "reason": "recent"
-    },
-    {
-      "slug": "bluesky",
-      "reason": "recent"
-    },
-    {
-      "slug": "posteo",
-      "reason": "recent"
-    },
-    {
-      "slug": "snapchat",
-      "reason": "recent"
-    },
-    {
-      "slug": "mojeek",
-      "reason": "recent"
-    },
-    {
-      "slug": "marginalia",
-      "reason": "recent"
-    },
-    {
-      "slug": "miniflux",
-      "reason": "recent"
-    },
-    {
-      "slug": "feedbin",
-      "reason": "recent"
-    },
-    {
-      "slug": "newsboat",
-      "reason": "recent"
-    },
-    {
-      "slug": "google-news",
-      "reason": "recent"
-    },
-    {
-      "slug": "firefox",
-      "reason": "recent"
-    },
-    {
-      "slug": "tor-browser",
-      "reason": "recent"
-    },
-    {
-      "slug": "librewolf",
-      "reason": "recent"
-    },
-    {
-      "slug": "mullvad-browser",
-      "reason": "recent"
-    },
-    {
-      "slug": "ladybird",
-      "reason": "recent"
-    },
-    {
-      "slug": "f-droid",
-      "reason": "recent"
-    },
-    {
-      "slug": "obtainium",
-      "reason": "recent"
-    },
-    {
-      "slug": "aurora-store",
-      "reason": "recent"
-    },
-    {
-      "slug": "izzyondroid",
-      "reason": "recent"
-    },
-    {
-      "slug": "flathub",
-      "reason": "recent"
-    },
-    {
       "slug": "vlc",
-      "reason": "recent"
-    },
-    {
-      "slug": "jellyfin",
-      "reason": "recent"
-    },
-    {
-      "slug": "navidrome",
-      "reason": "recent"
-    },
-    {
-      "slug": "mpv",
-      "reason": "recent"
-    },
-    {
-      "slug": "funkwhale",
-      "reason": "recent"
-    },
-    {
-      "slug": "home-assistant",
-      "reason": "recent"
-    },
-    {
-      "slug": "esphome",
-      "reason": "recent"
-    },
-    {
-      "slug": "zigbee2mqtt",
-      "reason": "recent"
-    },
-    {
-      "slug": "pi-hole",
-      "reason": "recent"
-    },
-    {
-      "slug": "openhab",
-      "reason": "recent"
-    },
-    {
-      "slug": "libreoffice",
-      "reason": "recent"
-    },
-    {
-      "slug": "onlyoffice",
-      "reason": "recent"
-    },
-    {
-      "slug": "collabora-online",
-      "reason": "recent"
-    },
-    {
-      "slug": "etherpad",
-      "reason": "recent"
-    },
-    {
-      "slug": "gnumeric",
-      "reason": "recent"
-    },
-    {
-      "slug": "tiddlywiki",
-      "reason": "recent"
-    },
-    {
-      "slug": "anki",
-      "reason": "recent"
-    },
-    {
-      "slug": "datasette",
-      "reason": "recent"
-    },
-    {
-      "slug": "chrome",
-      "reason": "recent"
-    },
-    {
-      "slug": "google-play",
-      "reason": "recent"
-    },
-    {
-      "slug": "spotify",
-      "reason": "recent"
-    },
-    {
-      "slug": "amazon-alexa",
-      "reason": "recent"
-    },
-    {
-      "slug": "microsoft-365",
-      "reason": "recent"
-    },
-    {
-      "slug": "kodi",
-      "reason": "recent"
-    },
-    {
-      "slug": "newpipe",
-      "reason": "recent"
-    },
-    {
-      "slug": "freetube",
-      "reason": "recent"
-    },
-    {
-      "slug": "strawberry",
-      "reason": "recent"
-    },
-    {
-      "slug": "mopidy",
-      "reason": "recent"
-    },
-    {
-      "slug": "ampache",
-      "reason": "recent"
-    },
-    {
-      "slug": "youtube",
-      "reason": "recent"
-    },
-    {
-      "slug": "ai-horde",
-      "reason": "recent"
-    },
-    {
-      "slug": "fooocus",
-      "reason": "recent"
-    },
-    {
-      "slug": "invokeai",
-      "reason": "recent"
-    },
-    {
-      "slug": "draw-things",
-      "reason": "recent"
-    },
-    {
-      "slug": "adobe-firefly",
-      "reason": "recent"
-    },
-    {
-      "slug": "midjourney",
-      "reason": "recent"
-    },
-    {
-      "slug": "handy",
-      "reason": "recent"
-    },
-    {
-      "slug": "buzz",
-      "reason": "recent"
-    },
-    {
-      "slug": "vibe",
-      "reason": "recent"
-    },
-    {
-      "slug": "speech-note",
-      "reason": "recent"
-    },
-    {
-      "slug": "voiceink",
-      "reason": "recent"
-    },
-    {
-      "slug": "otter",
-      "reason": "recent"
-    },
-    {
-      "slug": "firefox-translations",
-      "reason": "recent"
-    },
-    {
-      "slug": "libretranslate",
-      "reason": "recent"
-    },
-    {
-      "slug": "argos-translate",
-      "reason": "recent"
-    },
-    {
-      "slug": "translate-locally",
-      "reason": "recent"
-    },
-    {
-      "slug": "lingva",
-      "reason": "recent"
-    },
-    {
-      "slug": "google-translate",
-      "reason": "recent"
-    },
-    {
-      "slug": "radicale",
-      "reason": "recent"
-    },
-    {
-      "slug": "baikal",
-      "reason": "recent"
-    },
-    {
-      "slug": "davx5",
-      "reason": "recent"
-    },
-    {
-      "slug": "fossify-calendar",
-      "reason": "recent"
-    },
-    {
-      "slug": "etar",
-      "reason": "recent"
-    },
-    {
-      "slug": "proton-calendar",
-      "reason": "recent"
-    },
-    {
-      "slug": "google-calendar",
-      "reason": "recent"
-    },
-    {
-      "slug": "jitsi-meet",
-      "reason": "recent"
-    },
-    {
-      "slug": "bigbluebutton",
-      "reason": "recent"
-    },
-    {
-      "slug": "element-call",
-      "reason": "recent"
-    },
-    {
-      "slug": "galene",
-      "reason": "recent"
-    },
-    {
-      "slug": "jami",
-      "reason": "recent"
-    },
-    {
-      "slug": "zoom",
-      "reason": "recent"
-    },
-    {
-      "slug": "aider",
-      "reason": "recent"
-    },
-    {
-      "slug": "cline",
-      "reason": "recent"
-    },
-    {
-      "slug": "opencode",
-      "reason": "recent"
-    },
-    {
-      "slug": "kilo-code",
-      "reason": "recent"
-    },
-    {
-      "slug": "zed",
-      "reason": "recent"
-    },
-    {
-      "slug": "github-copilot",
-      "reason": "recent"
-    },
-    {
-      "slug": "anythingllm",
-      "reason": "recent"
-    },
-    {
-      "slug": "librechat",
-      "reason": "recent"
-    },
-    {
-      "slug": "open-webui",
-      "reason": "recent"
-    },
-    {
-      "slug": "chatbox",
-      "reason": "recent"
-    },
-    {
-      "slug": "khoj",
-      "reason": "recent"
-    },
-    {
-      "slug": "piper",
-      "reason": "recent"
-    },
-    {
-      "slug": "kokoro",
-      "reason": "recent"
-    },
-    {
-      "slug": "chatterbox",
-      "reason": "recent"
-    },
-    {
-      "slug": "espeak-ng",
-      "reason": "recent"
-    },
-    {
-      "slug": "sherpatts",
-      "reason": "recent"
-    },
-    {
-      "slug": "elevenlabs",
-      "reason": "recent"
-    },
-    {
-      "slug": "open-interpreter",
-      "reason": "recent"
-    },
-    {
-      "slug": "openai-codex",
-      "reason": "recent"
-    },
-    {
-      "slug": "claude-code",
-      "reason": "recent"
-    },
-    {
-      "slug": "nanobot",
-      "reason": "recent"
-    },
-    {
-      "slug": "nanoclaw",
-      "reason": "recent"
-    },
-    {
-      "slug": "ironclaw",
-      "reason": "recent"
-    },
-    {
-      "slug": "moltis",
       "reason": "recent"
     },
     {
@@ -1056,5 +1315,5 @@
     }
   ],
   "failed": [],
-  "finishedAt": "2026-11-17T11:13:31.080Z"
+  "finishedAt": "2026-12-02T10:55:00.444Z"
 }

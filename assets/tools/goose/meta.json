@@ -2,7 +2,7 @@
   "slug": "goose",
   "name": "goose",
   "source": "https://github.com/block/goose",
-  "capturedAt": "2026-10-23T15:23:06.031Z",
+  "capturedAt": "2026-12-02T10:34:16.232Z",
   "alt": "Screenshot of the goose website",
   "pageTitle": "GitHub - aaif-goose/goose: an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM · GitHub",
   "pageDescription": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM - aaif-goose/goose",
@@ -25,7 +25,7 @@
   "social": {
     "600": "assets/tools/goose/social-600.webp",
     "1200": "assets/tools/goose/social-1200.webp",
-    "from": "https://opengraph.githubassets.com/ee26d7b123ee444b1849674c1dbc12f8b2ec69d3f41b0158e6537419f7f2436a/aaif-goose/goose"
+    "from": "https://opengraph.githubassets.com/80125b0ddf784904ba84b3ffcda0c506c3494e475321b10177cf4124747b359d/aaif-goose/goose"
   },
   "color": "#1e2327",
   "colorFrom": "theme-color",

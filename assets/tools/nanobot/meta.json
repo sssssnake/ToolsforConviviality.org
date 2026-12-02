@@ -2,7 +2,7 @@
   "slug": "nanobot",
   "name": "nanobot",
   "source": "https://github.com/HKUDS/nanobot",
-  "capturedAt": "2026-10-30T21:44:30.348Z",
+  "capturedAt": "2026-12-02T10:53:32.256Z",
   "alt": "Screenshot of the nanobot website",
   "pageTitle": "GitHub - HKUDS/nanobot: Your lightweight open-source personal agent. · GitHub",
   "pageDescription": "Your lightweight open-source personal agent. Contribute to HKUDS/nanobot development by creating an account on GitHub.",
@@ -25,7 +25,7 @@
   "social": {
     "600": "assets/tools/nanobot/social-600.webp",
     "1200": "assets/tools/nanobot/social-1200.webp",
-    "from": "https://opengraph.githubassets.com/8086798189dee753b2a49d2c51a9ec8ec88a0e79344202df2c3f8bab8d342a59/HKUDS/nanobot"
+    "from": "https://opengraph.githubassets.com/c940cb81e06e947e3e215251b657cd62335d0d113e46d23914e5f8bde923992a/HKUDS/nanobot"
   },
   "color": "#1e2327",
   "colorFrom": "theme-color",

@@ -2,15 +2,15 @@
   "slug": "youtube",
   "name": "YouTube",
   "source": "https://www.youtube.com",
-  "capturedAt": "2026-10-29T00:37:06.399Z",
+  "capturedAt": "2026-12-02T10:46:27.166Z",
   "alt": "Screenshot of the YouTube website",
   "pageTitle": "YouTube",
   "pageDescription": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
   "icon": {
     "128": "assets/tools/youtube/icon-128.webp",
     "256": "assets/tools/youtube/icon-256.webp",
-    "from": "https://www.gstatic.com/youtube/img/web/monochrome/logo_512x512.png",
-    "sourceWidth": 512,
+    "from": "https://www.youtube.com/s/desktop/a8e5e740/img/favicon_144x144.png",
+    "sourceWidth": 144,
     "scalable": false,
     "lowRes": false
   },
@@ -19,9 +19,10 @@
     "1200": "assets/tools/youtube/social-1200.webp",
     "from": "https://www.youtube.com/img/desktop/yt_1200.png"
   },
-  "color": "#f8f8f8",
+  "color": "#f80838",
   "colorFrom": "icon",
   "notes": [
-    "screenshot skipped by override"
+    "screenshot skipped by override",
+    "manifest unreadable: fetch failed"
   ]
 }

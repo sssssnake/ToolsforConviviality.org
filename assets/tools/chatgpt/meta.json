@@ -2,24 +2,25 @@
   "slug": "chatgpt",
   "name": "ChatGPT",
   "source": "https://chatgpt.com",
-  "capturedAt": "2026-10-30T07:26:14.218Z",
+  "capturedAt": "2026-12-02T10:34:24.192Z",
   "alt": "Screenshot of the ChatGPT website",
-  "pageTitle": "Just a moment...",
-  "pageDescription": null,
-  "iconFallback": true,
+  "pageTitle": "ChatGPT: Chat, Work, Create & Code with AI",
+  "pageDescription": "Use ChatGPT to answer questions, write, create images, complete work, and code—all in one place. Get started for free or download the app.",
   "icon": {
     "128": "assets/tools/chatgpt/icon-128.webp",
     "256": "assets/tools/chatgpt/icon-256.webp",
-    "from": "favicon service",
-    "sourceWidth": 180,
-    "scalable": false,
-    "lowRes": false
+    "svg": "assets/tools/chatgpt/icon.svg",
+    "from": "https://chatgpt.com/unauth-mweb/images/favicon.svg",
+    "scalable": true
   },
-  "color": "#f8f8f8",
-  "colorFrom": "icon",
+  "social": {
+    "600": "assets/tools/chatgpt/social-600.webp",
+    "1200": "assets/tools/chatgpt/social-1200.webp",
+    "from": "https://cdn.openai.com/chatgpt/share-og.png"
+  },
+  "color": "#ffffff",
+  "colorFrom": "theme-color",
   "notes": [
-    "screenshot skipped by override",
-    "no usable icon found (an .ico favicon alone can't be converted)",
-    "icon taken from the favicon service"
+    "screenshot skipped by override"
   ]
 }

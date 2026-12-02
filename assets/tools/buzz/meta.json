@@ -2,7 +2,7 @@
   "slug": "buzz",
   "name": "Buzz",
   "source": "https://github.com/chidiwilliams/buzz",
-  "capturedAt": "2026-10-30T21:16:28.279Z",
+  "capturedAt": "2026-12-02T10:47:35.107Z",
   "alt": "Screenshot of the Buzz website",
   "pageTitle": "GitHub - chidiwilliams/buzz: Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper. · GitHub",
   "pageDescription": "Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper. - chidiwilliams/buzz",
@@ -25,7 +25,7 @@
   "social": {
     "600": "assets/tools/buzz/social-600.webp",
     "1200": "assets/tools/buzz/social-1200.webp",
-    "from": "https://opengraph.githubassets.com/a92bb1e571ae8fb4f7f537185e382a438d49173a513e38daf2d203c3948b6217/chidiwilliams/buzz"
+    "from": "https://opengraph.githubassets.com/1406fc7e1280484de54955f2b28ef3e40b8986e8fac527c11329baa6df6006d9/chidiwilliams/buzz"
   },
   "color": "#1e2327",
   "colorFrom": "theme-color",

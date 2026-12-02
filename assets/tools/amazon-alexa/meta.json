@@ -2,24 +2,21 @@
   "slug": "amazon-alexa",
   "name": "Amazon Alexa",
   "source": "https://alexa.amazon.com",
-  "capturedAt": "2026-10-30T07:30:20.185Z",
+  "capturedAt": "2026-12-02T10:45:23.678Z",
   "alt": "Screenshot of the Amazon Alexa website",
-  "pageTitle": "Sign in",
-  "pageDescription": null,
-  "iconFallback": true,
+  "pageTitle": "Alexa",
+  "pageDescription": "Dive deep into topics, draft messages, create images, build travel itineraries, and plan meals for the week.",
   "icon": {
     "128": "assets/tools/amazon-alexa/icon-128.webp",
     "256": "assets/tools/amazon-alexa/icon-256.webp",
-    "from": "favicon service",
-    "sourceWidth": 37,
+    "from": "https://m.media-amazon.com/images/G/01/Metis/Alexa-Initial_Blue.png",
+    "sourceWidth": 128,
     "scalable": false,
-    "lowRes": true
+    "lowRes": false
   },
-  "color": "#080808",
+  "color": "#0888d8",
   "colorFrom": "icon",
   "notes": [
-    "screenshot skipped by override",
-    "no usable icon found (an .ico favicon alone can't be converted)",
-    "icon taken from the favicon service"
+    "screenshot skipped by override"
   ]
 }

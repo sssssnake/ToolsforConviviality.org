@@ -2,10 +2,10 @@
   "slug": "microsoft-word",
   "name": "Microsoft Word",
   "source": "https://www.microsoft.com/en-us/microsoft-365/word",
-  "capturedAt": "2026-10-30T07:25:35.663Z",
+  "capturedAt": "2026-12-02T10:32:57.627Z",
   "alt": "Screenshot of the Microsoft Word website",
-  "pageTitle": "Free Online Document Editing with Microsoft Word | Microsoft 365",
-  "pageDescription": "Use Microsoft Word for online document editing with AI-powered suggestions from Copilot for grammar, style, and clarity. Write, edit, and collaborate anywhere. ",
+  "pageTitle": "Microsoft Word: AI Online Free Document Editor",
+  "pageDescription": "Try Microsoft Word, an AI-powered word processor with Copilot support for writing and editing. Collaborate online for free, on any device with Microsoft 365.",
   "iconFallback": true,
   "icon": {
     "128": "assets/tools/microsoft-word/icon-128.webp",

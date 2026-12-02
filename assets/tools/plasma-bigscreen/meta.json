@@ -1,0 +1,29 @@
+{
+  "slug": "plasma-bigscreen",
+  "name": "Plasma Bigscreen",
+  "source": "https://community.kde.org/Plasma_Bigscreen",
+  "capturedAt": "2026-12-02T10:54:20.541Z",
+  "alt": "Screenshot of the Plasma Bigscreen website",
+  "pageTitle": "Plasma Bigscreen - KDE Community Wiki",
+  "pageDescription": null,
+  "shot": {
+    "480": "assets/tools/plasma-bigscreen/shot-480.webp",
+    "960": "assets/tools/plasma-bigscreen/shot-960.webp",
+    "1600": "assets/tools/plasma-bigscreen/shot-1600.webp"
+  },
+  "mobile": {
+    "390": "assets/tools/plasma-bigscreen/mobile-390.webp",
+    "780": "assets/tools/plasma-bigscreen/mobile-780.webp"
+  },
+  "icon": {
+    "128": "assets/tools/plasma-bigscreen/icon-128.webp",
+    "256": "assets/tools/plasma-bigscreen/icon-256.webp",
+    "from": "https://www.kde.org/aether/media/180x180.png",
+    "sourceWidth": 180,
+    "scalable": false,
+    "lowRes": false
+  },
+  "color": "#2878b8",
+  "colorFrom": "icon",
+  "notes": []
+}

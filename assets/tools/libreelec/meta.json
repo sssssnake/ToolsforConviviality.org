@@ -1,0 +1,30 @@
+{
+  "slug": "libreelec",
+  "name": "LibreELEC",
+  "source": "https://libreelec.tv",
+  "capturedAt": "2026-12-02T10:54:05.197Z",
+  "alt": "Screenshot of the LibreELEC website",
+  "pageTitle": "LibreELEC - Just Enough OS for Kodi",
+  "pageDescription": "Turn your Raspberry Pi, PC, or Android box into the ultimate high-performance home theater PC. Ultra-lightweight, fast boot, and zero bloatware.",
+  "shot": {
+    "480": "assets/tools/libreelec/shot-480.webp",
+    "960": "assets/tools/libreelec/shot-960.webp",
+    "1600": "assets/tools/libreelec/shot-1600.webp"
+  },
+  "mobile": {
+    "390": "assets/tools/libreelec/mobile-390.webp",
+    "780": "assets/tools/libreelec/mobile-780.webp"
+  },
+  "icon": {
+    "128": "assets/tools/libreelec/icon-128.webp",
+    "256": "assets/tools/libreelec/icon-256.webp",
+    "svg": "assets/tools/libreelec/icon.svg",
+    "from": "https://libreelec.tv/favicon.svg",
+    "scalable": true
+  },
+  "color": "#080808",
+  "colorFrom": "icon",
+  "notes": [
+    "dismissed banner with button:has-text(\"Close\")"
+  ]
+}
