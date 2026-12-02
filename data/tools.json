@@ -1619,5 +1619,47 @@
     "capture": {
       "shot": false
     }
+  },
+  {
+    "slug": "libreelec",
+    "name": "LibreELEC",
+    "url": "https://libreelec.tv",
+    "repo": "LibreELEC/LibreELEC.tv"
+  },
+  {
+    "slug": "osmc",
+    "name": "OSMC",
+    "url": "https://osmc.tv",
+    "repo": "osmc/osmc"
+  },
+  {
+    "slug": "plasma-bigscreen",
+    "name": "Plasma Bigscreen",
+    "url": "https://community.kde.org/Plasma_Bigscreen"
+  },
+  {
+    "slug": "webos-ose",
+    "name": "webOS Open Source Edition",
+    "url": "https://www.webosose.org"
+  },
+  {
+    "slug": "flauncher",
+    "name": "FLauncher",
+    "url": "https://github.com/svrooij/flauncher",
+    "repo": "svrooij/flauncher"
+  },
+  {
+    "slug": "jellyfin-androidtv",
+    "name": "Jellyfin for Android TV",
+    "url": "https://github.com/jellyfin/jellyfin-androidtv",
+    "repo": "jellyfin/jellyfin-androidtv"
+  },
+  {
+    "slug": "google-tv",
+    "name": "Google TV",
+    "url": "https://tv.google",
+    "capture": {
+      "shot": false
+    }
   }
 ]
