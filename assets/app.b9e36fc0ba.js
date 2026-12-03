@@ -57,7 +57,7 @@ const CATS = [
   { id: "slides", name: "Slides", verb: "Make a presentation", instead: "Microsoft PowerPoint and Google Slides" },
   { id: "websites", name: "Websites", verb: "Build a website", instead: "Squarespace and Wix" },
   { id: "kids-languages", name: "Language apps for kids", verb: "Teach my child words in more than one language", instead: "Lingokids", hidden: true },
-  { id: "tv", name: "Smart TV software", verb: "Run my TV without ads on the home screen", instead: "Google TV", hidden: true },
+  { id: "tv", name: "Smart TV software", verb: "Run my TV without ads on the home screen", instead: "Google TV" },
   { id: "remove-bg", name: "Remove backgrounds", verb: "Cut the background out of a photo", instead: "remove.bg", parent: "design", hidden: true },
   { id: "collect", name: "Collecting & research", verb: "Collect and connect ideas", instead: "Pinterest and Google Keep" }
 ];
@@ -66,7 +66,7 @@ const GROUPS = [
   { name: "AI on my own terms", cats: ["code", "agents", "local-ai", "ai-images", "dictation", "tts"] },
   { name: "Write, think and make", cats: ["notes", "writing", "office", "spreadsheets", "slides", "collect", "whiteboards", "design", "effects"] },
   { name: "Talk and meet", cats: ["talk", "meet", "social", "email", "calendar"] },
-  { name: "Read, watch and listen", cats: ["news", "books", "video", "music"] },
+  { name: "Read, watch and listen", cats: ["news", "books", "video", "tv", "music"] },
   { name: "Find things out", cats: ["search", "maps", "translate"] },
   { name: "Keep my things safe", cats: ["files", "photos", "passwords"] },
   { name: "Run my devices", cats: ["browsers", "apps", "home"] },
