@@ -3497,6 +3497,8 @@ function currentId() {
   if (m) return ({ category: "cat-", tools: "tool-", size: "size-", benchmarks: "bench-", compare: "cmp-" })[m[1]] + m[2];
   return "__404";
 }
+// Short benchmark names for "X: alternative to Y" page titles, where the full "instead" text is too long.
+const ALTNAME = { code: "Claude Code", agents: "Manus", "ai-images": "Midjourney", dictation: "Otter.ai", notes: "Notion", files: "Google Drive", passwords: "Google Passwords", photos: "Google Photos", effects: "Instagram filters", design: "Adobe Photoshop", talk: "WhatsApp", meet: "Zoom", social: "Instagram", books: "Kindle", apps: "Google Play", office: "Microsoft 365", spreadsheets: "Excel", slides: "PowerPoint", translate: "Google Translate", collect: "Pinterest" };
 const clip = (s, n) => s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, "") + "…";
 const APPCAT = { tv: "MultimediaApplication", "kids-languages": "EducationalApplication", "remove-bg": "DesignApplication", "websites": "BusinessApplication", "spreadsheets": "BusinessApplication", "slides": "BusinessApplication", "writing": "BusinessApplication", "donations": "BusinessApplication", "email-marketing": "BusinessApplication", "analytics": "BusinessApplication", "whiteboards": "BusinessApplication", "code": "DeveloperApplication", "local-ai": "UtilitiesApplication", "tts": "MultimediaApplication", "dictation": "UtilitiesApplication", "translate": "ReferenceApplication", "calendar": "BusinessApplication", "meet": "CommunicationApplication", "ai-images": "MultimediaApplication", notes: "BusinessApplication", files: "UtilitiesApplication", maps: "TravelApplication", search: "ReferenceApplication", news: "ReferenceApplication", passwords: "SecurityApplication", browsers: "BrowserApplication", apps: "UtilitiesApplication", video: "MultimediaApplication", music: "MultimediaApplication", home: "UtilitiesApplication", office: "BusinessApplication", photos: "MultimediaApplication", effects: "MultimediaApplication", social: "SocialNetworkingApplication", talk: "CommunicationApplication", collect: "ReferenceApplication", books: "ReferenceApplication", agents: "UtilitiesApplication", design: "DesignApplication", email: "CommunicationApplication" };
 function crumbs(items) { return { "@type": "BreadcrumbList", itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: SITE + path })) }; }
@@ -3522,7 +3524,7 @@ function seo(id) {
         crumbs([["Home", "/"], ["Benchmarks", "/benchmarks/"], [t.name, idToPath(id)]])] }); }
   if (id.startsWith("tool-")) { const t = TOOLS.find(x => x.slug === id.slice(5)); if (!t) return out("Page not found", "That page doesn't exist.", { noindex: true });
     const n = total(t), c = catOf(t.cat), im = IMG[t.slug], soc = im && im.social && im.social[1200];
-    const alt = `${t.name}: alternative to ${c.instead} (${n}/30)`;
+    const alt = `${t.name}: alternative to ${ALTNAME[c.id] || c.instead} (${n}/30)`;
     return out(alt.length <= 60 ? alt : `${t.name} review: ${band(n)} (${n}/30)`, `Scored ${n}/30 (${band(n)}). ${t.one} Instead of ${t.replaces}.`, { nosuffix: true,
       image: soc ? SITE + A(soc) : SITE + "/assets/og-default.png", type: "article",
       ld: [{ "@type": "Review", name: `${t.name} review`, datePublished: "2026-10-23", author: { "@type": "Organization", name: "Tools for Conviviality", url: SITE + "/" },
