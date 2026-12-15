@@ -3522,7 +3522,8 @@ function seo(id) {
         crumbs([["Home", "/"], ["Benchmarks", "/benchmarks/"], [t.name, idToPath(id)]])] }); }
   if (id.startsWith("tool-")) { const t = TOOLS.find(x => x.slug === id.slice(5)); if (!t) return out("Page not found", "That page doesn't exist.", { noindex: true });
     const n = total(t), c = catOf(t.cat), im = IMG[t.slug], soc = im && im.social && im.social[1200];
-    return out(`${t.name} review: ${band(n)} (${n}/30)`, `Scored ${n}/30 (${band(n)}). ${t.one} Instead of ${t.replaces}.`, { nosuffix: true,
+    const alt = `${t.name}: alternative to ${c.instead} (${n}/30)`;
+    return out(alt.length <= 60 ? alt : `${t.name} review: ${band(n)} (${n}/30)`, `Scored ${n}/30 (${band(n)}). ${t.one} Instead of ${t.replaces}.`, { nosuffix: true,
       image: soc ? SITE + A(soc) : SITE + "/assets/og-default.png", type: "article",
       ld: [{ "@type": "Review", name: `${t.name} review`, datePublished: "2026-10-23", author: { "@type": "Organization", name: "Tools for Conviviality", url: SITE + "/" },
         reviewBody: t.body.join(" "), reviewRating: { "@type": "Rating", ratingValue: n, bestRating: 30, worstRating: 0, name: band(n) },
