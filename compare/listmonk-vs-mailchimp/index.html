@@ -116,14 +116,14 @@ main .wrap { padding-block: 48px 64px; }
 .home { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 48px; align-items: center; }
 .hero { position: relative; }
 .hero > * { position: relative; z-index: 1; }
-.hero h1 { font-size: clamp(44px, 7vw, 76px); line-height: .98; color: var(--accent); margin-top: 14px; }
+.hero h1 { font-size: clamp(44px, 7vw, 76px); line-height: .98; color: var(--accent); margin-top: 0; }
 .hero h1 .w { display: inline-block; animation: hero-rise .7s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--i) * 70ms + 80ms); }
 .hero h1 .hl { position: relative; display: inline-block; white-space: nowrap; }
 .hero h1 .pen { position: absolute; left: -2%; bottom: -.16em; width: 104%; height: .3em; overflow: visible; pointer-events: none; }
 .hero h1 .pen path { fill: none; stroke: var(--accent); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; animation: hero-pen .65s cubic-bezier(.5, .05, .3, 1) 1s both; }
 @keyframes hero-pen { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes hero-rise { from { opacity: 0; transform: translateY(.45em); } to { opacity: 1; transform: none; } }
-.hero .label, .hero .lede, .hero .hero-cta { animation: hero-rise .8s cubic-bezier(.2, .7, .2, 1) both; }
+.hero .lede, .hero .hero-cta { animation: hero-rise .8s cubic-bezier(.2, .7, .2, 1) both; }
 .hero .lede { animation-delay: .55s; } .hero .hero-cta { animation-delay: .7s; }
 .hero-mark { position: absolute !important; z-index: 0 !important; right: -70px; top: -60px; width: clamp(220px, 34vw, 400px); aspect-ratio: 1; background: var(--accent); opacity: .09; -webkit-mask: url(/mark.svg) center / contain no-repeat; mask: url(/mark.svg) center / contain no-repeat; animation: hero-spin 80s linear infinite; pointer-events: none; }
 @keyframes hero-spin { to { transform: rotate(360deg); } }
@@ -143,14 +143,14 @@ main .wrap { padding-block: 48px 64px; }
 @keyframes meter-fill { from { background: var(--meter-off); transform: scaleY(.3); } to { transform: none; } }
 .feature .meter { transform-origin: bottom; }
 @media (prefers-reduced-motion: reduce) {
-  .hero h1 .w, .hero h1 .pen path, .hero .label, .hero .lede, .hero .hero-cta, .hero-mark, .ticker-track, .feature .meter i.on { animation: none !important; }
+  .hero h1 .w, .hero h1 .pen path, .hero .lede, .hero .hero-cta, .hero-mark, .ticker-track, .feature .meter i.on { animation: none !important; }
   .hero h1 .pen path { stroke-dashoffset: 0; }
   .ticker { overflow-x: auto; } .ticker-track { width: auto; flex-wrap: wrap; }
   .ticker-track [data-dup] { display: none; }
 }
 .hero .lede { margin-top: 22px; color: var(--fg); max-width: 54ch; font-size: 17px; }
 .start-here { margin-top: 56px; }
-.start-here .start { font-size: 15px; font-weight: 500; color: var(--muted); margin: 0 0 24px; font-family: var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.start-here .start { font-size: 22px; font-weight: 600; color: var(--fg); margin: 0 0 24px; letter-spacing: -.01em; }
 .pgroups { columns: 3 300px; column-gap: 48px; }
 .pgroup { break-inside: avoid; margin-bottom: 40px; }
 .pg-name { margin: 0; padding-bottom: 8px; border-bottom: 2px solid var(--accent); font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); display: flex; justify-content: space-between; gap: 12px; }
@@ -163,7 +163,7 @@ main .wrap { padding-block: 48px 64px; }
 .purpose:hover .p-meta { color: var(--fg); }
 
 .card { background: var(--panel); padding: 24px; }
-.feature h2 { font-size: 30px; color: var(--accent); margin-top: 18px; }
+.feature h2 { font-size: 30px; color: var(--accent); margin-top: 0; }
 .feature .desc { margin-top: 10px; }
 .feature ul { list-style: none; padding: 16px 0 0; margin: 18px 0 0; border-top: 1px solid var(--line); display: grid; gap: 4px; font-size: 15px; }
 /* Score chip: the same four treatments as the review badges (solid blue, pale blue, white, rust), for a quick read of the verdict */
@@ -185,7 +185,7 @@ main .wrap { padding-block: 48px 64px; }
 .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; margin: 22px 0 8px; }
 .hero-cta .btn { width: auto; }
 .hero-cta .btn.primary { background: var(--accent); color: var(--on-accent); }
-.hero .start { font-size: 15px; font-weight: 500; color: var(--muted); margin: 34px 0 6px; font-family: var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.hero .start { font-size: 18px; font-weight: 600; color: var(--fg); margin: 34px 0 6px; }
 .pdf-card { display: grid; grid-template-columns: 120px 1fr; gap: 20px; align-items: center; border: 1px solid var(--accent); padding: 18px; margin: 28px 0; max-width: 760px; }
 .pdf-card img { width: 120px; height: auto; display: block; border: 1px solid var(--rule, var(--accent)); }
 .pdf-card h3 { color: var(--accent); font-size: 20px; margin-bottom: 6px; }
@@ -211,7 +211,7 @@ main .wrap { padding-block: 48px 64px; }
 .side-links { margin-top: 18px; display: grid; gap: 8px; font-size: 15px; }
 
 .sizes { margin-top: 64px; }
-.sizes h2 { font-size: 24px; margin-top: 8px; }
+.sizes h2 { font-size: 24px; margin-top: 0; }
 .size-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); margin-top: 20px; }
 .size-cell { background: var(--bg); padding: 18px; text-decoration: none; display: grid; gap: 6px; align-content: start; }
 .size-cell:hover { background: var(--panel-2); }
@@ -256,7 +256,6 @@ main .wrap { padding-block: 48px 64px; }
 .cmp-head { align-items: start; padding: 18px 0; }
 .cmp-side h2 { font-size: 20px; margin: 10px 0 2px; }
 .cmp-side h2 a { text-decoration: none; }
-.cmp-tag { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
 .feetab { margin: 40px 0 8px; }
 .feetab h2 { margin: 0 0 6px; }
 .feetab > p { margin: 0 0 14px; color: var(--muted); font-size: 15px; max-width: 70ch; }
@@ -282,7 +281,7 @@ main .wrap { padding-block: 48px 64px; }
 .related li span { color: var(--muted); font-size: 14px; }
 .review-body p.shot-credit { font-family: "IBM Plex Mono", monospace; color: var(--muted); font-size: 11px; line-height: 1.5; margin: -6px 0 6px; }
 .points { list-style: none; margin: 18px 0 8px; padding: 14px 0 2px; border-top: 1px solid var(--line); display: grid; gap: 8px; max-width: 640px; }
-.points h2 { font-size: 13px; font-family: var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0 0 4px; font-weight: 500; }
+.points h2 { font-size: 18px; color: var(--fg); margin: 0 0 6px; font-weight: 600; }
 .points li { position: relative; padding-left: 20px; font-size: 15px; }
 .points li::before { content: ""; position: absolute; left: 0; top: .5em; width: 8px; height: 8px; background: var(--accent); }
 .badge-ask { margin: 24px 0; max-width: 640px; border-top: 1px solid var(--line); padding-top: 12px; font-size: 12px; color: var(--muted); }
@@ -328,7 +327,7 @@ main .wrap { padding-block: 48px 64px; }
 .verdict-mini.v1, .verdict-mini.v2, .verdict-mini.v3 { color: var(--accent); } .verdict-mini.v4 { color: var(--stamp); }
 .verdict-mini { font-family: var(--stampface); font-weight: 500; text-transform: uppercase; letter-spacing: .06em; font-size: 12px; color: var(--stamp); }
 
-.list-note { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 26px 0 8px; }
+.list-note { font-size: 14px; color: var(--muted); margin: 26px 0 8px; }
 .tool-row { padding-right: 16px; }
 .compare { margin-top: 44px; max-width: 760px; }
 .compare h2 { font-size: 20px; margin: 0 0 4px; }
@@ -491,7 +490,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wr
 .theme-btn { display: inline-grid; place-items: center; width: 28px; height: 28px; padding: 0; background: transparent; color: var(--muted); border: 1px solid var(--line); cursor: pointer; }
 .theme-btn svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .theme-btn:hover, .theme-btn:focus-visible { color: var(--fg); border-color: var(--fg); }
-.what-core{font-size:clamp(22px,3vw,30px);line-height:1.35;max-width:30em;margin:28px 0 8px;color:var(--ink)}
+.what-core{font-size:clamp(22px,3vw,30px);line-height:1.35;max-width:30em;margin:28px 0 8px;color:var(--fg)}
 </style>
 <script data-goatcounter="https://toolsforconviviality.goatcounter.com/count" data-goatcounter-settings="{&quot;no_onload&quot;: true}" async="" src="//gc.zgo.at/count.js"></script>
 <script src="/assets/ascii-bg.js" defer=""></script>
@@ -522,7 +521,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
 <main id="app"><div class="wrap" id="view"><p class="crumbs"><a href="/">Home</a> / <a href="/compare/">Compare</a> / Mailchimp vs listmonk</p>
   <div class="page-head" style="margin-top:14px"><h1>Mailchimp vs listmonk</h1><p>listmonk scores 24 out of 30 and Mailchimp scores 14. listmonk is ahead on footprint, lock-in, self-direction, power and longevity.</p></div>
   <div class="cmp">
-    <div class="cmp-row cmp-head"><div class="cmp-label"></div><div class="cmp-side"><span class="logo lg"><img src="/assets/tools/mailchimp/icon-256.webp" alt="" loading="lazy" width="72" height="72"></span><h2><a href="/benchmarks/mailchimp/">Mailchimp</a></h2><p class="cmp-tag">The giant</p><span class="score-chip s3"><b>14/30</b> · Mixed</span><p class="one">The best-known email marketing service, owned by Intuit.</p></div><div class="cmp-side"><span class="logo lg"><img src="/assets/tools/listmonk/icon-256.webp" alt="" loading="lazy" width="72" height="72"></span><h2><a href="/tools/listmonk/">listmonk</a></h2><p class="cmp-tag">The small tool</p><span class="score-chip s2"><b>24/30</b> · Leaning convivial</span><p class="one">A newsletter and mailing list manager that runs as one program next to a PostgreSQL database.</p></div></div>
+    <div class="cmp-row cmp-head"><div class="cmp-label"></div><div class="cmp-side"><span class="logo lg"><img src="/assets/tools/mailchimp/icon-256.webp" alt="" loading="lazy" width="72" height="72"></span><h2><a href="/benchmarks/mailchimp/">Mailchimp</a></h2><span class="score-chip s3"><b>14/30</b> · Mixed</span><p class="one">The best-known email marketing service, owned by Intuit.</p></div><div class="cmp-side"><span class="logo lg"><img src="/assets/tools/listmonk/icon-256.webp" alt="" loading="lazy" width="72" height="72"></span><h2><a href="/tools/listmonk/">listmonk</a></h2><span class="score-chip s2"><b>24/30</b> · Leaning convivial</span><p class="one">A newsletter and mailing list manager that runs as one program next to a PostgreSQL database.</p></div></div>
     <div class="cmp-row"><div class="cmp-label">Footprint</div><div class="cmp-cell"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><b aria-label="2 out of 5">2</b></div></div><div class="cmp-cell win"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div></div></div><div class="cmp-row"><div class="cmp-label">Lock-in</div><div class="cmp-cell"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b aria-label="3 out of 5">3</b></div></div><div class="cmp-cell win"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div></div></div><div class="cmp-row"><div class="cmp-label">Self-direction</div><div class="cmp-cell"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><b aria-label="2 out of 5">2</b></div></div><div class="cmp-cell win"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b aria-label="5 out of 5">5</b></div></div></div><div class="cmp-row"><div class="cmp-label">Power</div><div class="cmp-cell"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></span><b aria-label="1 out of 5">1</b></div></div><div class="cmp-cell win"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div></div></div><div class="cmp-row"><div class="cmp-label">Longevity</div><div class="cmp-cell"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b aria-label="3 out of 5">3</b></div></div><div class="cmp-cell win"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div></div></div><div class="cmp-row"><div class="cmp-label">Delivery</div><div class="cmp-cell"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b aria-label="3 out of 5">3</b></div></div><div class="cmp-cell"><div class="meter-row"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b aria-label="3 out of 5">3</b></div></div></div><div class="cmp-row"><div class="cmp-label">Price</div><div class="cmp-cell">Free plan, then paid plans</div><div class="cmp-cell">Free to self-host</div></div><div class="cmp-row"><div class="cmp-label">Source</div><div class="cmp-cell">Closed source</div><div class="cmp-cell">Open source (AGPL-3.0)</div></div><div class="cmp-row"><div class="cmp-label">Runs on</div><div class="cmp-cell">Web</div><div class="cmp-cell">Web, self-hosted binary or Docker</div></div><div class="cmp-row"><div class="cmp-label">Maker</div><div class="cmp-cell">XL · Extra large</div><div class="cmp-cell">S · Small</div></div>
   </div>
   <div class="prose">
@@ -560,7 +559,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
   </div>
 </footer>
 
-<script src="/assets/app.20c0167fa1.js"></script>
+<script src="/assets/app.bf8233c56d.js"></script>
 
 
 

@@ -2373,14 +2373,12 @@ function home() {
   return `${tickerHtml()}<div class="home">
     <section class="hero">
       <span class="hero-mark" aria-hidden="true"></span>
-      <p class="label">A directory of convivial software</p>
       <h1>${heroTitle()}</h1>
       <p class="lede">Small, independent tools, scored out of 30 on six questions from Ivan Illich's <i>Tools for Conviviality</i>. Does the software serve you, or the other way around?</p>
       <div class="hero-cta"><a class="btn primary" href="#ranking">See the ranking <span aria-hidden="true">↗</span></a><a class="btn" href="#what">What is conviviality? <span aria-hidden="true">↗</span></a></div>
     </section>
     <aside>
       <div class="card feature" aria-live="polite">
-        <p class="label">A random tool in the collection</p>
         <h2>${esc(t.name)}</h2>
         <p class="desc">${esc(t.one)}</p>
         <ul><li>Instead of ${esc(t.replaces)}</li><li>${SIZES[t.size].name} maker · ${SCOPES[t.scope].name}</li><li><span class="score-chip s${total(t) >= 25 ? 1 : total(t) >= 18 ? 2 : total(t) >= 10 ? 3 : 4}"><b>${total(t)}/30</b> · ${band(total(t))}</span></li></ul>
@@ -2406,7 +2404,6 @@ function home() {
     }).join("")}</div>`).join("")}</div>
   </section>
   <section class="sizes how">
-    <p class="label">How it works</p>
     <h2>Six questions, one score.</h2>
     <div class="size-grid">
       <a class="size-cell" href="#method"><span class="size-letter">6</span><span>Six questions</span><small>Footprint, lock-in, self-direction, power, longevity and delivery, like a heuristic evaluation of how software treats its people.</small></a>
@@ -2416,7 +2413,6 @@ function home() {
     </div>
   </section>
   <section class="sizes">
-    <p class="label">Who makes it</p>
     <h2>Every tool has a size, from one person to a giant.</h2>
     <div class="size-grid">${Object.entries(SIZES).map(([k, v]) => `<div class="size-cell"><span class="size-letter">${k}</span><span>${v.name}</span><small>${v.short}</small></div>`).join("")}</div>
   </section>`;
@@ -2988,7 +2984,7 @@ function compareSummary(p) {
 function compare(slug) {
   const p = pairOf(slug); if (!p) return notFound();
   const [tool, big] = pairTools(p), a = big, b = tool;
-  const side = (t, tag) => `<div class="cmp-side">${logo(t, "lg")}<h2><a href="#${t.bench ? "bench" : "tool"}-${t.slug}">${esc(t.name)}</a></h2><p class="cmp-tag">${tag}</p><span class="score-chip s${chipClass(total(t))}"><b>${total(t)}/30</b> · ${band(total(t))}</span><p class="one">${esc(t.one)}</p></div>`;
+  const side = t => `<div class="cmp-side">${logo(t, "lg")}<h2><a href="#${t.bench ? "bench" : "tool"}-${t.slug}">${esc(t.name)}</a></h2><span class="score-chip s${chipClass(total(t))}"><b>${total(t)}/30</b> · ${band(total(t))}</span><p class="one">${esc(t.one)}</p></div>`;
   const row = (label, x, y, win) => `<div class="cmp-row"><div class="cmp-label">${label}</div><div class="cmp-cell${win === 1 ? " win" : ""}">${x}</div><div class="cmp-cell${win === 2 ? " win" : ""}">${y}</div></div>`;
   const meter = (t, i) => `<span class="meter" aria-hidden="true">${[0, 1, 2, 3, 4].map(j => `<i class="${j < t.s[i] ? "on" : ""}"></i>`).join("")}</span><b aria-label="${t.s[i]} out of 5">${t.s[i]}</b>`;
   const crit = CRITERIA.map((k, i) => row(esc(k.name), `<div class="meter-row">${meter(a, i)}</div>`, `<div class="meter-row">${meter(b, i)}</div>`, a.s[i] > b.s[i] ? 1 : b.s[i] > a.s[i] ? 2 : 0)).join("");
@@ -2998,7 +2994,7 @@ function compare(slug) {
   return `<p class="crumbs"><a href="#home">Home</a> / <a href="#compare">Compare</a> / ${esc(a.name)} vs ${esc(b.name)}</p>
   <div class="page-head" style="margin-top:14px"><h1>${esc(a.name)} vs ${esc(b.name)}</h1><p>${esc(compareSummary(p))}</p></div>
   <div class="cmp">
-    <div class="cmp-row cmp-head"><div class="cmp-label"></div>${side(a, "The giant")}${side(b, "The small tool")}</div>
+    <div class="cmp-row cmp-head"><div class="cmp-label"></div>${side(a)}${side(b)}</div>
     ${crit}${facts}
   </div>
   <div class="prose">
