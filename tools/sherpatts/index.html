@@ -407,6 +407,7 @@ a.fbtn { text-decoration: none; display: inline-block; }
 .info { background: var(--panel); border: 1px solid var(--line); }
 .info-bar { display: flex; justify-content: space-between; align-items: center; padding: 7px 12px; background: var(--band); color: var(--band-fg); font-family: var(--mono); font-size: 12px; }
 .info-bar i { width: 10px; height: 10px; border: 1.5px solid var(--band-fg); display: block; }
+.info-note { margin: 0; padding: 0 16px 16px; font-size: 13px; line-height: 1.45; color: var(--muted); }
 .info dl { margin: 0; padding: 14px 16px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 7px 16px; font-size: 14px; }
 .info dt { font-family: var(--mono); font-size: 12px; color: var(--muted); text-align: right; padding-top: 2px; }
 .info dd { margin: 0; overflow-wrap: anywhere; }
@@ -551,6 +552,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
       </dl>
       <div class="meters"><div class="meter-row"><span>Footprint</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div><div class="meter-row"><span>Lock-in</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b aria-label="5 out of 5">5</b></div><div class="meter-row"><span>Self-direction</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div><div class="meter-row"><span>Power</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div><div class="meter-row"><span>Longevity</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b aria-label="3 out of 5">3</b></div><div class="meter-row"><span>Delivery</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div></div>
       <div class="score-badge" data-n="24"><div class="bimg bl" data-src="/badges/sherpatts-light.svg"><img src="/badges/sherpatts-light.svg" alt="Tools for Conviviality review: 24 out of 30, Leaning convivial" width="255" height="72"></div><div class="bimg bd" data-src="/badges/sherpatts-dark.svg"><img src="/badges/sherpatts-dark.svg" alt="Tools for Conviviality review: 24 out of 30, Leaning convivial" width="255" height="72"></div></div>
+      <p class="info-note">Scores are our opinion, based on public sources. If something looks wrong, <a href="/suggest/">tell us</a>.</p>
     </aside>
   </div></div></main>
 
@@ -579,7 +581,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
   </div>
 </footer>
 
-<script src="/assets/app.d83df0684c.js"></script>
+<script src="/assets/app.9597a728fb.js"></script>
 
 
 
