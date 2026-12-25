@@ -1661,5 +1661,10 @@
     "capture": {
       "shot": false
     }
+  },
+  {
+    "slug": "verityped",
+    "name": "Verityped",
+    "url": "https://verityped.com"
   }
 ]
