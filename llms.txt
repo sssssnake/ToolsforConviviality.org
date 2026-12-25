@@ -12,3 +12,4 @@
 - [How we score](https://toolsforconviviality.org/how-we-score/)
 - [Directory and leaderboard, ranked by score](https://toolsforconviviality.org/directory/)
 - [Benchmarks](https://toolsforconviviality.org/benchmarks/)
+- [Big tech, scored: the essay and ranking](https://toolsforconviviality.org/big-tech-scores/)

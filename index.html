@@ -77,6 +77,41 @@ p { margin: 0; }
 main { overflow-x: clip; }
 main .wrap { padding-block: 48px 64px; }
 
+/* Big tech essay */
+.gfig { margin: 28px 0 0; max-width: 760px; border: 1px solid var(--line); background: var(--panel); padding: 18px 20px 14px; }
+.gfig figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; font-size: 15px; margin-bottom: 14px; }
+.gfig figcaption b { font-weight: 600; }
+.gkey { color: var(--muted); font-size: 14px; }
+.gd { display: inline-block; width: 13px; height: 13px; border-radius: 50%; box-sizing: border-box; vertical-align: -1px; }
+.gd.small { background: var(--accent); }
+.gd.big { background: var(--panel); border: 3px solid var(--fg); }
+.gkey .gd.small { margin-left: 12px; }
+.grow { display: grid; grid-template-columns: 112px 1fr; gap: 18px; align-items: center; height: 52px; font-size: 15px; }
+.gtrack { position: relative; height: 100%; margin-right: 10px; }
+.gtrack::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--line); }
+.gtrack .gd { position: absolute; top: 50%; transform: translate(-50%, -50%); }
+.gline { position: absolute; top: calc(50% - 1px); height: 2px; background: var(--muted); }
+.gv { position: absolute; top: 2px; transform: translateX(-50%); font-family: var(--mono); font-weight: 500; font-size: 12px; }
+.gaxis { height: 22px; }
+.gaxis .gtrack::before { content: none; }
+.gaxis b { position: absolute; transform: translateX(-50%); font-family: var(--mono); font-weight: 400; font-size: 11px; color: var(--muted); }
+.glist { max-width: 760px; margin-top: 24px; display: grid; gap: 2px; }
+.glist a { display: grid; grid-template-columns: minmax(0, 210px) 1fr 2.4ch; gap: 14px; align-items: center; text-decoration: none; padding: 4px 0; font-size: 15px; }
+.glist a:hover .gname { text-decoration: underline; }
+.glist .gname { overflow-wrap: anywhere; line-height: 1.25; }
+.glist b { font-family: var(--mono); font-weight: 500; font-size: 13px; text-align: right; }
+.gbar { position: relative; height: 12px; background: var(--meter-off); }
+.gbar i { display: block; height: 100%; background: var(--fg); }
+.gbar::after { content: ""; position: absolute; left: var(--avg); top: -16px; bottom: -16px; border-left: 2px solid var(--accent); }
+.hands { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; margin: 24px 0; display: grid; gap: 12px; }
+.hands h2 { font-size: 22px; }
+.review-body .hands-by { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+@media (max-width: 560px) {
+  .gfig { padding: 14px 14px 10px; }
+  .grow { grid-template-columns: 92px 1fr; gap: 14px; font-size: 14px; }
+  .glist a { grid-template-columns: 112px 1fr 2.4ch; gap: 10px; font-size: 14px; }
+}
+
 /* Home */
 .home { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 48px; align-items: center; }
 .hero { position: relative; }
@@ -495,12 +530,12 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
     <aside>
       <div class="card feature" aria-live="polite">
         <p class="label">A random tool in the collection</p>
-        <h2>Standard Ebooks</h2>
-        <p class="desc">Free, carefully made editions of public-domain books, with no account and no catch.</p>
-        <ul><li>Instead of Free and cheap Kindle classics</li><li>Small maker · Tool</li><li><span class="score-chip s1"><b>27/30</b> · Convivial</span></li></ul>
-        <div class="meters"><div class="meter-row"><span>Footprint</span><span class="meter"><i class="on" style="--d:0"></i><i class="on" style="--d:1"></i><i class="on" style="--d:2"></i><i class="on" style="--d:3"></i><i></i></span><b>4</b></div><div class="meter-row"><span>Lock-in</span><span class="meter"><i class="on" style="--d:2"></i><i class="on" style="--d:3"></i><i class="on" style="--d:4"></i><i class="on" style="--d:5"></i><i class="on" style="--d:6"></i></span><b>5</b></div><div class="meter-row"><span>Self-direction</span><span class="meter"><i class="on" style="--d:4"></i><i class="on" style="--d:5"></i><i class="on" style="--d:6"></i><i class="on" style="--d:7"></i><i></i></span><b>4</b></div><div class="meter-row"><span>Power</span><span class="meter"><i class="on" style="--d:6"></i><i class="on" style="--d:7"></i><i class="on" style="--d:8"></i><i class="on" style="--d:9"></i><i class="on" style="--d:10"></i></span><b>5</b></div><div class="meter-row"><span>Longevity</span><span class="meter"><i class="on" style="--d:8"></i><i class="on" style="--d:9"></i><i class="on" style="--d:10"></i><i class="on" style="--d:11"></i><i class="on" style="--d:12"></i></span><b>5</b></div><div class="meter-row"><span>Delivery</span><span class="meter"><i class="on" style="--d:10"></i><i class="on" style="--d:11"></i><i class="on" style="--d:12"></i><i class="on" style="--d:13"></i><i></i></span><b>4</b></div></div>
+        <h2>Antura</h2>
+        <p class="desc">An open source literacy and language game for kids, born as a game for Syrian children and now teaching five languages.</p>
+        <ul><li>Instead of Lingokids</li><li>Small maker · Tool</li><li><span class="score-chip s2"><b>24/30</b> · Leaning convivial</span></li></ul>
+        <div class="meters"><div class="meter-row"><span>Footprint</span><span class="meter"><i class="on" style="--d:0"></i><i class="on" style="--d:1"></i><i class="on" style="--d:2"></i><i></i><i></i></span><b>3</b></div><div class="meter-row"><span>Lock-in</span><span class="meter"><i class="on" style="--d:2"></i><i class="on" style="--d:3"></i><i class="on" style="--d:4"></i><i class="on" style="--d:5"></i><i class="on" style="--d:6"></i></span><b>5</b></div><div class="meter-row"><span>Self-direction</span><span class="meter"><i class="on" style="--d:4"></i><i class="on" style="--d:5"></i><i class="on" style="--d:6"></i><i class="on" style="--d:7"></i><i class="on" style="--d:8"></i></span><b>5</b></div><div class="meter-row"><span>Power</span><span class="meter"><i class="on" style="--d:6"></i><i class="on" style="--d:7"></i><i class="on" style="--d:8"></i><i class="on" style="--d:9"></i><i></i></span><b>4</b></div><div class="meter-row"><span>Longevity</span><span class="meter"><i class="on" style="--d:8"></i><i class="on" style="--d:9"></i><i class="on" style="--d:10"></i><i class="on" style="--d:11"></i><i></i></span><b>4</b></div><div class="meter-row"><span>Delivery</span><span class="meter"><i class="on" style="--d:10"></i><i class="on" style="--d:11"></i><i class="on" style="--d:12"></i><i></i><i></i></span><b>3</b></div></div>
         <div class="btn-row">
-          <a class="btn" href="/tools/standard-ebooks/">Read the review <span aria-hidden="true">↗</span></a>
+          <a class="btn" href="/tools/antura/">Read the review <span aria-hidden="true">↗</span></a>
           <button class="btn ghost" type="button" id="another">Show me another <span aria-hidden="true">↻</span></button>
         </div>
       </div>
@@ -539,6 +574,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
     <div class="foot-links">
       <a href="/how-we-score/">How we score</a>
       <a href="/benchmarks/">Benchmarks</a>
+      <a href="/big-tech-scores/">Big tech, scored</a>
       <a href="/compare/">Compare</a>
       <a href="/improve-my-conviviality-score/">Improve your score</a>
       <a href="/for-agents/">For AI agents</a>
@@ -556,7 +592,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
   </div>
 </footer>
 
-<script src="/assets/app.5b308d0bce.js"></script>
+<script src="/assets/app.20c0167fa1.js"></script>
 
 
 

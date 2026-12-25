@@ -16,7 +16,7 @@
 <meta id="og-url" property="og:url" content="https://toolsforconviviality.org/tools/keila/">
 <meta id="og-image" property="og:image" content="https://toolsforconviviality.org/assets/tools/keila/social-1200.webp">
 <meta name="twitter:card" content="summary_large_image">
-<script id="ld" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Review","name":"Keila review","datePublished":"2026-10-23","author":{"@type":"Organization","name":"Tools for Conviviality","url":"https://toolsforconviviality.org/"},"reviewBody":"A small press with a hand-fed printer can keep its mailing list in its own hands, and Keila applies the same idea to email. The project says it is AGPL v3 and 100% open source with no proprietary components, and the site says it is made in Germany and hosted in the EU, without naming a company. Keila scores a 4 on footprint, lock-in, self-direction and power and a 3 on longevity and delivery. You can write issues with a visual editor, Markdown or plain text, segment contacts, turn tracking off with one click and use a documented API, and there is a public roadmap. Self-hosting uses the pentacent/keila Docker image, and the site cites volunteer contributions to the project. The release we read, v0.40.1 dated 31 October, fixed several stored cross-site scripting bugs in forms and campaigns and says updating is recommended for any instance that lets untrusted users in. Its version numbers are below 1.0. Running it means a Docker image to keep current and a sending route to choose. Scores are our reading of public sources.","reviewRating":{"@type":"Rating","ratingValue":22,"bestRating":30,"worstRating":0,"name":"Leaning convivial"},"itemReviewed":{"@type":"SoftwareApplication","name":"Keila","url":"https://www.keila.io","description":"An open source newsletter tool you can run yourself or use hosted, made in Germany.","applicationCategory":"BusinessApplication","operatingSystem":"Web, self-hosted Docker image"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolsforconviviality.org/"},{"@type":"ListItem","position":2,"name":"Email marketing","item":"https://toolsforconviviality.org/category/email-marketing/"},{"@type":"ListItem","position":3,"name":"Keila","item":"https://toolsforconviviality.org/tools/keila/"}]}]}</script>
+<script id="ld" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Review","name":"Keila review","datePublished":"2026-11-12","author":{"@type":"Organization","name":"Tools for Conviviality","url":"https://toolsforconviviality.org/"},"reviewBody":"A small press with a hand-fed printer can keep its mailing list in its own hands, and Keila applies the same idea to email. The project says it is AGPL v3 and 100% open source with no proprietary components, and the site says it is made in Germany and hosted in the EU, without naming a company. Keila scores a 4 on footprint, lock-in, self-direction and power and a 3 on longevity and delivery. You can write issues with a visual editor, Markdown or plain text, segment contacts, turn tracking off with one click and use a documented API, and there is a public roadmap. Self-hosting uses the pentacent/keila Docker image, and the site cites volunteer contributions to the project. The release we read, v0.40.1 dated 31 October, fixed several stored cross-site scripting bugs in forms and campaigns and says updating is recommended for any instance that lets untrusted users in. Its version numbers are below 1.0. Running it means a Docker image to keep current and a sending route to choose. Scores are our reading of public sources.","reviewRating":{"@type":"Rating","ratingValue":22,"bestRating":30,"worstRating":0,"name":"Leaning convivial"},"itemReviewed":{"@type":"SoftwareApplication","name":"Keila","url":"https://www.keila.io","description":"An open source newsletter tool you can run yourself or use hosted, made in Germany.","applicationCategory":"BusinessApplication","operatingSystem":"Web, self-hosted Docker image"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolsforconviviality.org/"},{"@type":"ListItem","position":2,"name":"Email marketing","item":"https://toolsforconviviality.org/category/email-marketing/"},{"@type":"ListItem","position":3,"name":"Keila","item":"https://toolsforconviviality.org/tools/keila/"}]}]}</script>
 <link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 /* Layout: a public notice board. Periwinkle band on top, purposes on the left,
@@ -76,6 +76,41 @@ p { margin: 0; }
 
 main { overflow-x: clip; }
 main .wrap { padding-block: 48px 64px; }
+
+/* Big tech essay */
+.gfig { margin: 28px 0 0; max-width: 760px; border: 1px solid var(--line); background: var(--panel); padding: 18px 20px 14px; }
+.gfig figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; font-size: 15px; margin-bottom: 14px; }
+.gfig figcaption b { font-weight: 600; }
+.gkey { color: var(--muted); font-size: 14px; }
+.gd { display: inline-block; width: 13px; height: 13px; border-radius: 50%; box-sizing: border-box; vertical-align: -1px; }
+.gd.small { background: var(--accent); }
+.gd.big { background: var(--panel); border: 3px solid var(--fg); }
+.gkey .gd.small { margin-left: 12px; }
+.grow { display: grid; grid-template-columns: 112px 1fr; gap: 18px; align-items: center; height: 52px; font-size: 15px; }
+.gtrack { position: relative; height: 100%; margin-right: 10px; }
+.gtrack::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--line); }
+.gtrack .gd { position: absolute; top: 50%; transform: translate(-50%, -50%); }
+.gline { position: absolute; top: calc(50% - 1px); height: 2px; background: var(--muted); }
+.gv { position: absolute; top: 2px; transform: translateX(-50%); font-family: var(--mono); font-weight: 500; font-size: 12px; }
+.gaxis { height: 22px; }
+.gaxis .gtrack::before { content: none; }
+.gaxis b { position: absolute; transform: translateX(-50%); font-family: var(--mono); font-weight: 400; font-size: 11px; color: var(--muted); }
+.glist { max-width: 760px; margin-top: 24px; display: grid; gap: 2px; }
+.glist a { display: grid; grid-template-columns: minmax(0, 210px) 1fr 2.4ch; gap: 14px; align-items: center; text-decoration: none; padding: 4px 0; font-size: 15px; }
+.glist a:hover .gname { text-decoration: underline; }
+.glist .gname { overflow-wrap: anywhere; line-height: 1.25; }
+.glist b { font-family: var(--mono); font-weight: 500; font-size: 13px; text-align: right; }
+.gbar { position: relative; height: 12px; background: var(--meter-off); }
+.gbar i { display: block; height: 100%; background: var(--fg); }
+.gbar::after { content: ""; position: absolute; left: var(--avg); top: -16px; bottom: -16px; border-left: 2px solid var(--accent); }
+.hands { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; margin: 24px 0; display: grid; gap: 12px; }
+.hands h2 { font-size: 22px; }
+.review-body .hands-by { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+@media (max-width: 560px) {
+  .gfig { padding: 14px 14px 10px; }
+  .grow { grid-template-columns: 92px 1fr; gap: 14px; font-size: 14px; }
+  .glist a { grid-template-columns: 112px 1fr 2.4ch; gap: 10px; font-size: 14px; }
+}
 
 /* Home */
 .home { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 48px; align-items: center; }
@@ -495,6 +530,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
     <img src="/assets/tools/keila/shot-960.webp" srcset="/assets/tools/keila/shot-480.webp 480w, /assets/tools/keila/shot-960.webp 960w, /assets/tools/keila/shot-1600.webp 1600w" sizes="(min-width: 900px) 640px, 100vw" alt="Screenshot of the Keila website" loading="lazy" width="960" height="600"></figure>
     <p class="shot-credit">Screenshot from www.keila.io, taken 2026-11-12, shown to help you recognise the tool. It belongs to its maker. <a href="/about/">Ask us to remove it</a>.</p>
       <p>A small press with a hand-fed printer can keep its mailing list in its own hands, and Keila applies the same idea to email. The project says it is AGPL v3 and 100% open source with no proprietary components, and the site says it is made in Germany and hosted in the EU, without naming a company.</p><p>Keila scores a 4 on footprint, lock-in, self-direction and power and a 3 on longevity and delivery. You can write issues with a visual editor, Markdown or plain text, segment contacts, turn tracking off with one click and use a documented API, and there is a public roadmap. Self-hosting uses the pentacent/keila Docker image, and the site cites volunteer contributions to the project.</p><p>The release we read, v0.40.1 dated 31 October, fixed several stored cross-site scripting bugs in forms and campaigns and says updating is recommended for any instance that lets untrusted users in. Its version numbers are below 1.0.</p><p>Running it means a Docker image to keep current and a sending route to choose. Scores are our reading of public sources.</p>
+      
       <ul class="points" aria-label="What makes Keila unusual"><h2>What stands out</h2><li>AGPL v3, made in Germany, run it yourself or use the hosted service</li><li>A recent release fixed several stored cross-site scripting bugs</li><li>Version 0.40</li></ul>
       <div class="visit"><a class="btn" href="https://www.keila.io" target="_blank" rel="noopener">Visit Keila <span aria-hidden="true">↗</span></a></div>
       <details class="badge-ask"><summary>Do you make Keila? Get the badge for your site</summary>
@@ -512,7 +548,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
         <dt>Runs on</dt><dd>Web, self-hosted Docker image</dd>
         <dt>Price</dt><dd>Free to self-host; hosted prices not read</dd>
         <dt>Source</dt><dd>Open source (AGPL-3.0)</dd>
-        <dt>Reviewed</dt><dd>October 2026</dd>
+        <dt>Reviewed</dt><dd>November 2026</dd>
       </dl>
       <div class="meters"><div class="meter-row"><span>Footprint</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div><div class="meter-row"><span>Lock-in</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div><div class="meter-row"><span>Self-direction</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div><div class="meter-row"><span>Power</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b aria-label="4 out of 5">4</b></div><div class="meter-row"><span>Longevity</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b aria-label="3 out of 5">3</b></div><div class="meter-row"><span>Delivery</span><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b aria-label="3 out of 5">3</b></div></div>
       <div class="score-badge" data-n="22"><div class="bimg bl" data-src="/badges/keila-light.svg"><img src="/badges/keila-light.svg" alt="Tools for Conviviality review: 22 out of 30, Leaning convivial" width="255" height="72"></div><div class="bimg bd" data-src="/badges/keila-dark.svg"><img src="/badges/keila-dark.svg" alt="Tools for Conviviality review: 22 out of 30, Leaning convivial" width="255" height="72"></div></div>
@@ -526,6 +562,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
     <div class="foot-links">
       <a href="/how-we-score/">How we score</a>
       <a href="/benchmarks/">Benchmarks</a>
+      <a href="/big-tech-scores/">Big tech, scored</a>
       <a href="/compare/">Compare</a>
       <a href="/improve-my-conviviality-score/">Improve your score</a>
       <a href="/for-agents/">For AI agents</a>
@@ -543,7 +580,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
   </div>
 </footer>
 
-<script src="/assets/app.5b308d0bce.js"></script>
+<script src="/assets/app.20c0167fa1.js"></script>
 
 
 

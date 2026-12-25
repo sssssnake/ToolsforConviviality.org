@@ -78,6 +78,41 @@ p { margin: 0; }
 main { overflow-x: clip; }
 main .wrap { padding-block: 48px 64px; }
 
+/* Big tech essay */
+.gfig { margin: 28px 0 0; max-width: 760px; border: 1px solid var(--line); background: var(--panel); padding: 18px 20px 14px; }
+.gfig figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; font-size: 15px; margin-bottom: 14px; }
+.gfig figcaption b { font-weight: 600; }
+.gkey { color: var(--muted); font-size: 14px; }
+.gd { display: inline-block; width: 13px; height: 13px; border-radius: 50%; box-sizing: border-box; vertical-align: -1px; }
+.gd.small { background: var(--accent); }
+.gd.big { background: var(--panel); border: 3px solid var(--fg); }
+.gkey .gd.small { margin-left: 12px; }
+.grow { display: grid; grid-template-columns: 112px 1fr; gap: 18px; align-items: center; height: 52px; font-size: 15px; }
+.gtrack { position: relative; height: 100%; margin-right: 10px; }
+.gtrack::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--line); }
+.gtrack .gd { position: absolute; top: 50%; transform: translate(-50%, -50%); }
+.gline { position: absolute; top: calc(50% - 1px); height: 2px; background: var(--muted); }
+.gv { position: absolute; top: 2px; transform: translateX(-50%); font-family: var(--mono); font-weight: 500; font-size: 12px; }
+.gaxis { height: 22px; }
+.gaxis .gtrack::before { content: none; }
+.gaxis b { position: absolute; transform: translateX(-50%); font-family: var(--mono); font-weight: 400; font-size: 11px; color: var(--muted); }
+.glist { max-width: 760px; margin-top: 24px; display: grid; gap: 2px; }
+.glist a { display: grid; grid-template-columns: minmax(0, 210px) 1fr 2.4ch; gap: 14px; align-items: center; text-decoration: none; padding: 4px 0; font-size: 15px; }
+.glist a:hover .gname { text-decoration: underline; }
+.glist .gname { overflow-wrap: anywhere; line-height: 1.25; }
+.glist b { font-family: var(--mono); font-weight: 500; font-size: 13px; text-align: right; }
+.gbar { position: relative; height: 12px; background: var(--meter-off); }
+.gbar i { display: block; height: 100%; background: var(--fg); }
+.gbar::after { content: ""; position: absolute; left: var(--avg); top: -16px; bottom: -16px; border-left: 2px solid var(--accent); }
+.hands { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; margin: 24px 0; display: grid; gap: 12px; }
+.hands h2 { font-size: 22px; }
+.review-body .hands-by { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+@media (max-width: 560px) {
+  .gfig { padding: 14px 14px 10px; }
+  .grow { grid-template-columns: 92px 1fr; gap: 14px; font-size: 14px; }
+  .glist a { grid-template-columns: 112px 1fr 2.4ch; gap: 10px; font-size: 14px; }
+}
+
 /* Home */
 .home { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 48px; align-items: center; }
 .hero { position: relative; }
@@ -494,6 +529,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
     <div class="foot-links">
       <a href="#method">How we score</a>
       <a href="#benchmarks">Benchmarks</a>
+      <a href="#giants">Big tech, scored</a>
       <a href="#compare">Compare</a>
       <a href="#improve">Improve your score</a>
       <a href="#agents">For AI agents</a>
@@ -513,6 +549,10 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
 
 <script>
 const REVIEWED = "October 2026";
+// Reviews first published after October 2026: date -> slugs. Everything else keeps REVIEWED.
+const LATER = {"2026-11-12":["listmonk","ghost","buttondown","keila","mautic","kit","mailchimp"],"2026-11-13":["liberapay","open-collective","ko-fi","github-sponsors","buy-me-a-coffee","steady","patreon"],"2026-11-15":["zettlr","apostrophe","calligra-words","typst","ia-writer","lyx","grist","baserow","nocodb","visidata","marp","slidev","revealjs","quarto","presenterm","hedgedoc","la-suite-docs","wordpress","publii","silex","webstudio","neocities","bear-blog","carrd","microsoft-excel","microsoft-powerpoint","manus","notion","squarespace","wix"],"2026-11-17":["rembg","withoutbg","backgroundremover","imgly-background-removal","backgroundkiller","antura","gcompris","eduactiv8","lingoplaytime","remove-bg","lingokids"],"2026-12-02":["libreelec","osmc","plasma-bigscreen","webos-ose","flauncher","jellyfin-androidtv","google-tv"]};
+const revDate = t => (Object.entries(LATER).find(([, l]) => l.includes(t.slug)) || ["2026-10-23"])[0];
+const revMonth = t => ({ "10": "October", "11": "November", "12": "December" })[revDate(t).slice(5, 7)] + " " + revDate(t).slice(0, 4);
 const CRITERIA = [
   { key: "foot", name: "Footprint", from: "Biological degradation", q: "Does it run light, work offline, and keep going on an old laptop, or does it need new hardware and a data centre?" },
   { key: "lock", name: "Lock-in", from: "Radical monopoly", q: "Can you leave with your stuff in an open format, or does it make you depend on a whole category of product to take part?" },
@@ -3402,11 +3442,12 @@ function tool(slug, isBench) {
   <div class="review">
     <article class="review-body">
       <div class="review-head">${logo(t, "lg")}<div class="page-head"><h1>${esc(t.name)}</h1><p>${esc(t.one)}</p></div></div>
-      ${isBench ? `<p class="bench-note"><b>Benchmark review.</b> Giants are reviewed rarely, to show what the tools in the directory are measured against. This one is not listed in the directory, and it is an example, not a recommendation. Scores are our opinion on the six questions, based on public sources and dated ${REVIEWED}.</p>` : `<p class="instead">Instead of <b>${esc(t.replaces)}</b></p>`}
+      ${isBench ? `<p class="bench-note"><b>Benchmark review.</b> Giants are reviewed rarely, to show what the tools in the directory are measured against. This one is not listed in the directory, and it is an example, not a recommendation. Scores are our opinion on the six questions, based on public sources and dated ${revMonth(t)}.</p>` : `<p class="instead">Instead of <b>${esc(t.replaces)}</b></p>`}
       ${chips(t)}
       ${isBench ? "" : discNote(t)}
       ${shot(t)}
       ${t.body.map(p => `<p>${esc(p)}</p>`).join("")}
+      ${t.hands ? `<section class="hands"><h2>What it was like to use</h2>${t.hands.text.map(x => `<p>${esc(x)}</p>`).join("")}<p class="hands-by">Jeff Humble, ${esc(t.hands.when)}</p></section>` : ""}
       ${t.points && t.points.length ? `<ul class="points" aria-label="What makes ${esc(t.name)} unusual"><h2>What stands out</h2>${t.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
       <div class="visit"><a class="btn" href="${t.url}" target="_blank" rel="noopener">Visit ${esc(t.name)} <span aria-hidden="true">↗</span></a></div>
       ${isBench ? "" : badgeBox(t)}
@@ -3421,7 +3462,7 @@ function tool(slug, isBench) {
         <dt>Runs on</dt><dd>${esc(t.platforms)}</dd>
         <dt>Price</dt><dd>${esc(t.price)}</dd>
         <dt>Source</dt><dd>${esc(t.source)}</dd>
-        <dt>Reviewed</dt><dd>${REVIEWED}</dd>
+        <dt>Reviewed</dt><dd>${revMonth(t)}</dd>
       </dl>
       <div class="meters">${CRITERIA.map((k, i) => `<div class="meter-row"><span>${k.name}</span><span class="meter" aria-hidden="true">${[0,1,2,3,4].map(j => `<i class="${j < t.s[i] ? "on" : ""}"></i>`).join("")}</span><b aria-label="${t.s[i]} out of 5">${t.s[i]}</b></div>`).join("")}</div>
       ${scoreBadge(t)}
@@ -3514,7 +3555,7 @@ function compare(slug) {
     <p>${esc(p.cost)}</p>
     <h2>How to move</h2>
     <p>${esc(p.move)}</p>
-    <p>Scores are our opinion on six questions from Ivan Illich, based on public sources and dated ${REVIEWED}. Read the full reviews of <a href="#bench-${a.slug}">${esc(a.name)}</a> and <a href="#tool-${b.slug}">${esc(b.name)}</a>, or see <a href="#method">how we score</a>.</p>
+    <p>Scores are our opinion on six questions from Ivan Illich, based on public sources. Read the full reviews of <a href="#bench-${a.slug}">${esc(a.name)}</a> and <a href="#tool-${b.slug}">${esc(b.name)}</a>, or see <a href="#method">how we score</a>.</p>
     ${others.length ? `<p>Also instead of ${esc(b.name)}: ${others.map(o => { const [x] = pairTools(o); return `<a href="#cmp-${pairSlug(o)}">${esc(x.name)}</a>`; }).join(", ")}.</p>` : ""}
   </div>
   <div class="visit"><a class="btn primary" href="${b.url}" target="_blank" rel="noopener">Visit ${esc(b.name)} <span aria-hidden="true">↗</span></a> <a class="btn" href="#cat-${b.cat}">More tools for “${esc(catOf(b.cat).verb.toLowerCase())}” <span aria-hidden="true">↗</span></a></div>`;
@@ -3678,12 +3719,47 @@ function benchmarks() {
   return `<p class="crumbs"><a href="#home">Home</a> / Benchmarks</p>
   <div class="page-head" style="margin-top:14px"><h1>Benchmarks: how the giants score</h1><p>A few extra large tools, scored with the same six questions, so you can see what everything else is measured against.</p></div>
   <div class="prose">
-    <p>The directory is for small and medium tools. Now and then we review a giant too, so a score of 25 has something to be compared with. These reviews are examples, not recommendations, and they are not listed in the directory.</p>
+    <p>The directory is for small and medium tools. Now and then we review a giant too, so a score of 25 has something to be compared with. These reviews are examples, not recommendations, and they are not listed in the directory. We also <a href="#giants">ranked all of them and charted where they lose points</a>.</p>
   </div>
   <div class="tool-list">${BENCH.map(t => row(t)).join("")}</div>
   <div class="prose">
     <h2>What they show</h2>
     <p>The giants tend to be excellent at the job and hard to leave. They score high on Delivery, because they work for nearly everyone, and low on Power, because one company holds the controls. See each giant <a href="#compare">next to its best replacement</a>, open the <a href="#directory">directory</a> to see the alternatives, or read <a href="#method">how we score</a> to see how the questions work.</p>
+  </div>`;
+}
+
+function giants() {
+  const avg = (l, f) => l.reduce((a, t) => a + f(t), 0) / l.length, one = n => n.toFixed(1);
+  const at = v => (v / 5 * 100).toFixed(2) + "%";
+  const rows = CRITERIA.map((k, i) => ({ k, b: avg(BENCH, t => t.s[i]), a: avg(TOOLS, t => t.s[i]) }));
+  const bt = avg(BENCH, total), at30 = avg(TOOLS, total);
+  const ranked = BENCH.slice().sort((x, y) => total(y) - total(x) || x.name.localeCompare(y.name));
+  return `<p class="crumbs"><a href="#home">Home</a> / <a href="#benchmarks">Benchmarks</a> / Big tech, scored</p>
+  <div class="page-head" style="margin-top:14px"><h1>We scored ${BENCH.length} big tech products on a book from 1973</h1><p>They are very good at the job, and hardly any of them let you hold the controls.</p></div>
+  <div class="prose">
+    <p>In the early 1970s a group in Berkeley put a computer terminal in a record shop so that anyone who wandered in could leave a message on it. <a href="https://www.computerhistory.org/fellowawards/hall/lee-felsenstein/" target="_blank" rel="noopener">Community Memory</a> was an early online community, and its engineer, Lee Felsenstein, went on to help shape the personal computer. One of the books that <a href="https://en.wikipedia.org/wiki/Lee_Felsenstein" target="_blank" rel="noopener">influenced him</a> was Ivan Illich's <i>Tools for Conviviality</i>, published in 1973.</p>
+    <p>Its third chapter names six ways a tool can tip out of balance and start running the person who picked it up. We turned those six into <a href="#method">questions about software</a>, each scored from 0 to 5, and put ${BENCH.length} well-known products through them, from Gmail to TikTok, next to the ${TOOLS.length} smaller tools in our <a href="#directory">directory</a>.</p>
+    <h2>The big products win one question out of six</h2>
+  </div>
+  <figure class="gfig">
+    <figcaption><b>Average score on each question, out of 5</b><span class="gkey"><i class="gd big"></i> ${BENCH.length} big products <i class="gd small"></i> ${TOOLS.length} smaller tools</span></figcaption>
+    ${rows.map(r => `<div class="grow"><span class="gname">${r.k.name}</span><span class="gtrack" role="img" aria-label="${r.k.name}: big products ${one(r.b)}, smaller tools ${one(r.a)}"><i class="gline" style="left:${at(Math.min(r.a, r.b))};width:${at(Math.abs(r.a - r.b))}"></i><i class="gd big" style="left:${at(r.b)}"></i><i class="gd small" style="left:${at(r.a)}"></i><b class="gv" style="left:${at(r.b)}">${one(r.b)}</b><b class="gv" style="left:${at(r.a)}">${one(r.a)}</b></span></div>`).join("")}
+    <div class="grow gaxis" aria-hidden="true"><span></span><span class="gtrack">${[0, 1, 2, 3, 4, 5].map(n => `<b style="left:${at(n)}">${n}</b>`).join("")}</span></div>
+  </figure>
+  <div class="prose">
+    <p>Out of 30, the big products average ${one(bt)} and the smaller tools ${one(at30)}. The big ones are ahead on Delivery, the question of whether the thing does its job, and anyone who has tried to talk a family group out of WhatsApp knows how far that goes. ${BENCH.filter(t => t.s[5] === 5).length} of the ${BENCH.length} get full marks there, against ${TOOLS.filter(t => t.s[5] === 5).length} of the ${TOOLS.length} smaller tools.</p>
+    <h2>Power is the widest gap</h2>
+    <p>Power asks who holds the controls: who owns the thing, whether its code is open, whether the price shuts people out and whether your data is the product. ${BENCH.filter(t => t.s[3] < 2).length} of the ${BENCH.length} big products score 0 or 1. The rest get a 2, and they are ${joinNames(BENCH.filter(t => t.s[3] >= 2).map(t => `<a href="#bench-${t.slug}">${esc(t.name)}</a>`))}.</p>
+    <p>Lock-in comes next. ${TOOLS.filter(t => t.s[1] === 5).length} of the smaller tools get a 5 because you can pack up and go with your files in a format something else can read. None of the big products do, and the only one with a 4 is <a href="#bench-google-search">Google Search</a>.</p>
+    <h2>All ${BENCH.length}, ranked</h2>
+    <p><a href="#bench-openai-codex">OpenAI Codex</a> comes top, helped by a command line tool whose code is public under the Apache-2.0 licence. <a href="#bench-tiktok">TikTok</a> and <a href="#bench-instagram">Instagram</a> are at the bottom, both paid for by advertising and both built around a feed that picks what you see next. The blue line marks the smaller tools' average.</p>
+  </div>
+  <div class="glist" style="--avg:${(at30 / 30 * 100).toFixed(2)}%">${ranked.map(t => `<a href="#bench-${t.slug}"><span class="gname">${esc(t.name)}</span><span class="gbar"><i style="width:${(total(t) / 30 * 100).toFixed(2)}%"></i></span><b>${total(t)}</b></a>`).join("")}</div>
+  <div class="prose">
+    <h2>What is wrong with this test</h2>
+    <p>We picked the smaller tools because they looked like good replacements, so they start with an advantage, and a random app from an app store would probably do worse. The rubric is ours as well. Illich was writing about schools, hospitals and cars, and he never gave anything a mark out of 30.</p>
+    <p>A total also hides a lot. Two products can both land on 15 for different reasons, and a point either way between neighbours means very little, so open the review before you settle an argument with it.</p>
+    <p>All of this is our opinion, based on public sources. If you think a score is wrong, <a href="#submit">tell us which one and why</a>, or look up what would <a href="#compare">replace each product</a> and what you would give up by switching.</p>
   </div>`;
 }
 
@@ -3732,7 +3808,7 @@ function method() {
   <div class="criteria">${CRITERIA.map(k => `<div class="crit"><span class="from">From “${k.from}”</span><h3>${k.name}</h3><p>${k.q}</p></div>`).join("")}</div>
   <div class="prose">
     <h2>What the totals mean</h2>
-    <p>The total becomes a verdict, shown on every review as a badge that runs from full blue for convivial to red for restrictive. The verdict is a judgement made by people, dated, and open to change.</p>
+    <p>The total becomes a verdict, shown on every review as a badge that runs from full blue for convivial to red for restrictive. The verdict is our opinion, dated and open to change.</p>
   </div>
   <div class="bands">
     <div class="band-cell b1"><b>Convivial</b><span>25 to 30</span></div>
@@ -3741,8 +3817,6 @@ function method() {
     <div class="band-cell b4"><b>Restrictive</b><span>0 to 9</span></div>
   </div>
   <div class="prose">
-    <h2>Who does the scoring</h2>
-    <p>An AI model does the first pass. It reads each tool's own pages, repository and policies and applies the six questions the same way every time, so a score does not swing with a reviewer's mood or taste on a given day. It works only from public sources and does not use the tool, which means a score is a reading of what the maker says and shows, and it can be wrong or miss something. A person checks every review before it goes up, and we correct mistakes when people point them out through the <a href="#submit">suggestion form</a>.</p>
     <h2>Size: who makes it</h2>
     <dl class="def">${Object.entries(SIZES).map(([k, v]) => `<dt>${k}</dt><dd>${v.def}</dd>`).join("")}</dl>
     <h2>Scope: how much of your life it holds</h2>
@@ -3880,7 +3954,7 @@ function governance() {
     <h2>Scoring</h2>
     <p>Every tool gets the same six questions, scored 0 to 5 for a total out of 30, with fixed verdict bands, and the giants we review as benchmarks get the same test. The questions are on <a href="#method">how we score</a>. Anyone can propose a change through the <a href="#involve">get-involved form</a>, and if a question or band changes we will say so and rescore everything together.</p>
     <h2>Reviews and corrections</h2>
-    <p>Reviews are drafted with the help of AI from public sources and judged against the rubric. Each carries a date, and the scores are our opinion. If you spot a mistake, tell us through the forms on this site, and we will fix factual errors and note any change that moves a score. A maker can ask us to stop using their images.</p>
+    <p>Reviews are based on public sources and judged against the rubric. Each carries a date, and the scores are our opinion. If you spot a mistake, tell us through the forms on this site, and we will fix factual errors and note any change that moves a score. A maker can ask us to stop using their images.</p>
     <h2>Money</h2>
     <p>The site sets no tracking cookies and counts visits with GoatCounter, which stores no personal data (see the privacy policy). It earns money mainly through the optional "Buy us a coffee" tip, and that money goes toward the domain, hosting and our time.</p>
     <h2>What might change</h2>
@@ -4001,7 +4075,7 @@ function notFound() {
 }
 
 const SITE = "https://toolsforconviviality.org";
-const ROUTES = { home: "/", directory: "/directory/", benchmarks: "/benchmarks/", agents: "/for-agents/", improve: "/improve-my-conviviality-score/", what: "/what-is-conviviality/", method: "/how-we-score/", about: "/about/", submit: "/suggest/", impressum: "/legal-notice/", privacy: "/privacy/", thanks: "/thanks/", compare: "/compare/", ranking: "/directory/?order=score", involve: "/get-involved/", suggestcat: "/suggest-a-category/", governance: "/governance/", guides: "/more-categories/" };
+const ROUTES = { home: "/", directory: "/directory/", benchmarks: "/benchmarks/", agents: "/for-agents/", improve: "/improve-my-conviviality-score/", what: "/what-is-conviviality/", method: "/how-we-score/", about: "/about/", submit: "/suggest/", impressum: "/legal-notice/", privacy: "/privacy/", thanks: "/thanks/", compare: "/compare/", ranking: "/directory/?order=score", involve: "/get-involved/", suggestcat: "/suggest-a-category/", governance: "/governance/", guides: "/more-categories/", giants: "/big-tech-scores/" };
 const idToPath = id => ROUTES[id] || (id.startsWith("cat-") ? `/category/${id.slice(4)}/` : id.startsWith("tool-") ? `/tools/${id.slice(5)}/` : id.startsWith("bench-") ? `/benchmarks/${id.slice(6)}/` : id.startsWith("size-") ? `/size/${id.slice(5)}/` : id.startsWith("cmp-") ? `/compare/${id.slice(4)}/` : "/");
 function currentId() {
   let p = location.pathname.replace(/index\.html$/, ""); if (!p.endsWith("/")) p += "/";
@@ -4029,10 +4103,11 @@ function seo(id) {
     return out(`${big.name} vs ${tool.name}: scores side by side`, cd, { nosuffix: true, ld: [crumbs([["Home", "/"], ["Compare", "/compare/"], [`${big.name} vs ${tool.name}`, idToPath(id)]]), listLd([big, tool])] }); }
   if (id === "improve") return out("Improve my conviviality score: a field guide for software makers", "A free 12-page PDF and checklist for making your app more convivial, with what reviewers look at for each of the six questions and a plain answer on how it affects your income.", { ld: [crumbs([["Home", "/"], ["Improve my conviviality score", "/improve-my-conviviality-score/"]])] });
   if (id === "agents") return out("For AI agents: build a more convivial tool", "A prompt for coding agents that audits a project against six questions from Ivan Illich, makes it more convivial, and prepares a submission to the directory.", { ld: [crumbs([["Home", "/"], ["For AI agents", "/for-agents/"]])] });
+  if (id === "giants") return out(`We scored ${BENCH.length} big tech products on a 1973 book`, "Gmail, TikTok, ChatGPT and 43 others against six questions from Ivan Illich. They win on doing the job and lose badly on who holds the controls.", { nosuffix: true, type: "article", image: SITE + "/assets/og-big-tech-scores.png", ld: [{ "@type": "Article", headline: `We scored ${BENCH.length} big tech products on a book from 1973`, datePublished: "2026-12-25", image: SITE + "/assets/og-big-tech-scores.png", author: { "@type": "Organization", name: "Tools for Conviviality", url: SITE + "/" } }, crumbs([["Home", "/"], ["Benchmarks", "/benchmarks/"], ["Big tech, scored", "/big-tech-scores/"]])] });
   if (id === "benchmarks") return out("Benchmarks: how Word, WhatsApp and Gmail score", "How a few of the biggest tools score on the same six questions we use for small ones, as examples of what everything else is measured against.", { ld: [crumbs([["Home", "/"], ["Benchmarks", "/benchmarks/"]])] });
   if (id.startsWith("bench-")) { const t = BENCH.find(x => x.slug === id.slice(6)); if (!t) return out("Page not found", "That page doesn't exist.", { noindex: true });
     const n = total(t); return out(`${t.name} benchmark review: ${band(n)} (${n}/30)`, `${n}/30, ${band(n)}. ${t.one} How ${t.name} scores on the six questions we use for every tool.`, { nosuffix: true, type: "article",
-      ld: [{ "@type": "Review", name: `${t.name} benchmark review`, datePublished: "2026-10-23", author: { "@type": "Organization", name: "Tools for Conviviality", url: SITE + "/" }, reviewBody: t.body.join(" "),
+      ld: [{ "@type": "Review", name: `${t.name} benchmark review`, datePublished: revDate(t), author: { "@type": "Organization", name: "Tools for Conviviality", url: SITE + "/" }, reviewBody: t.body.join(" "),
         reviewRating: { "@type": "Rating", ratingValue: n, bestRating: 30, worstRating: 0, name: band(n) }, itemReviewed: { "@type": "SoftwareApplication", name: t.name, url: t.url, description: t.one, applicationCategory: APPCAT[t.cat] || "UtilitiesApplication", operatingSystem: t.platforms } },
         crumbs([["Home", "/"], ["Benchmarks", "/benchmarks/"], [t.name, idToPath(id)]])] }); }
   if (id.startsWith("tool-")) { const t = TOOLS.find(x => x.slug === id.slice(5)); if (!t) return out("Page not found", "That page doesn't exist.", { noindex: true });
@@ -4040,7 +4115,7 @@ function seo(id) {
     const alt = `${t.name}: alternative to ${ALTNAME[c.id] || c.instead} (${n}/30)`;
     return out(alt.length <= 60 ? alt : `${t.name} review: ${band(n)} (${n}/30)`, `Scored ${n}/30 (${band(n)}). ${t.one} Instead of ${t.replaces}.`, { nosuffix: true,
       image: soc ? SITE + A(soc) : SITE + "/assets/og-default.png", type: "article",
-      ld: [{ "@type": "Review", name: `${t.name} review`, datePublished: "2026-10-23", author: { "@type": "Organization", name: "Tools for Conviviality", url: SITE + "/" },
+      ld: [{ "@type": "Review", name: `${t.name} review`, datePublished: revDate(t), author: { "@type": "Organization", name: "Tools for Conviviality", url: SITE + "/" },
         reviewBody: t.body.join(" "), reviewRating: { "@type": "Rating", ratingValue: n, bestRating: 30, worstRating: 0, name: band(n) },
         itemReviewed: { "@type": "SoftwareApplication", name: t.name, url: t.url, description: t.one, applicationCategory: APPCAT[t.cat] || "UtilitiesApplication", operatingSystem: t.platforms } },
         crumbs([["Home", "/"], [c.name, "/category/" + c.id + "/"], [t.name, idToPath(id)]])] }); }
@@ -4136,6 +4211,7 @@ function render() {
   else if (h === "involve") { html = involve(); nav = ""; }
   else if (h === "suggestcat") { html = suggestCategory(); nav = ""; }
   else if (h === "guides") { html = guides(); nav = ""; }
+  else if (h === "giants") { html = giants(); nav = ""; }
   else if (h === "governance") html = governance();
   else if (h === "thanks") html = thanks();
   else html = notFound();

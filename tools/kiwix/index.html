@@ -77,6 +77,41 @@ p { margin: 0; }
 main { overflow-x: clip; }
 main .wrap { padding-block: 48px 64px; }
 
+/* Big tech essay */
+.gfig { margin: 28px 0 0; max-width: 760px; border: 1px solid var(--line); background: var(--panel); padding: 18px 20px 14px; }
+.gfig figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; font-size: 15px; margin-bottom: 14px; }
+.gfig figcaption b { font-weight: 600; }
+.gkey { color: var(--muted); font-size: 14px; }
+.gd { display: inline-block; width: 13px; height: 13px; border-radius: 50%; box-sizing: border-box; vertical-align: -1px; }
+.gd.small { background: var(--accent); }
+.gd.big { background: var(--panel); border: 3px solid var(--fg); }
+.gkey .gd.small { margin-left: 12px; }
+.grow { display: grid; grid-template-columns: 112px 1fr; gap: 18px; align-items: center; height: 52px; font-size: 15px; }
+.gtrack { position: relative; height: 100%; margin-right: 10px; }
+.gtrack::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; border-top: 1px solid var(--line); }
+.gtrack .gd { position: absolute; top: 50%; transform: translate(-50%, -50%); }
+.gline { position: absolute; top: calc(50% - 1px); height: 2px; background: var(--muted); }
+.gv { position: absolute; top: 2px; transform: translateX(-50%); font-family: var(--mono); font-weight: 500; font-size: 12px; }
+.gaxis { height: 22px; }
+.gaxis .gtrack::before { content: none; }
+.gaxis b { position: absolute; transform: translateX(-50%); font-family: var(--mono); font-weight: 400; font-size: 11px; color: var(--muted); }
+.glist { max-width: 760px; margin-top: 24px; display: grid; gap: 2px; }
+.glist a { display: grid; grid-template-columns: minmax(0, 210px) 1fr 2.4ch; gap: 14px; align-items: center; text-decoration: none; padding: 4px 0; font-size: 15px; }
+.glist a:hover .gname { text-decoration: underline; }
+.glist .gname { overflow-wrap: anywhere; line-height: 1.25; }
+.glist b { font-family: var(--mono); font-weight: 500; font-size: 13px; text-align: right; }
+.gbar { position: relative; height: 12px; background: var(--meter-off); }
+.gbar i { display: block; height: 100%; background: var(--fg); }
+.gbar::after { content: ""; position: absolute; left: var(--avg); top: -16px; bottom: -16px; border-left: 2px solid var(--accent); }
+.hands { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; margin: 24px 0; display: grid; gap: 12px; }
+.hands h2 { font-size: 22px; }
+.review-body .hands-by { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+@media (max-width: 560px) {
+  .gfig { padding: 14px 14px 10px; }
+  .grow { grid-template-columns: 92px 1fr; gap: 14px; font-size: 14px; }
+  .glist a { grid-template-columns: 112px 1fr 2.4ch; gap: 10px; font-size: 14px; }
+}
+
 /* Home */
 .home { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 48px; align-items: center; }
 .hero { position: relative; }
@@ -495,6 +530,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
     <img src="/assets/tools/kiwix/shot-960.webp" srcset="/assets/tools/kiwix/shot-480.webp 480w, /assets/tools/kiwix/shot-960.webp 960w, /assets/tools/kiwix/shot-1600.webp 1600w" sizes="(min-width: 900px) 640px, 100vw" alt="Screenshot of the Kiwix website" loading="lazy" width="960" height="600"></figure>
     <p class="shot-credit">Screenshot from kiwix.org, taken 2026-12-02, shown to help you recognise the tool. It belongs to its maker. <a href="/about/">Ask us to remove it</a>.</p>
       <p>The Hitchhiker's Guide to the Galaxy is a pocket book that knows everything and carries friendly letters on its cover telling you not to panic, and Kiwix is a real-world cousin of it. It is a Swiss non-profit association, founded in 2006 and registered in Lausanne, that lets you download Wikipedia, Project Gutenberg and other collections in a single file and read them anywhere with no connection. It runs on Windows, Mac, Linux, Android and iOS.</p><p>Its funding comes mostly from grants, led by the Wikimedia Foundation, along with donations and paid services for organisations, and it publishes audited accounts. There is nothing to sign up for and nothing watching what you look up, and Kiwix scores a 5 on lock-in, self-direction, power and longevity and a 4 on footprint.</p><p>Delivery is a 3 because a download is a snapshot that goes stale, and the biggest collections need a lot of storage.</p><p>For a classroom, a long flight or a village with a poor connection, a single file means the knowledge is already on the machine when the signal drops.</p>
+      
       <ul class="points" aria-label="What makes Kiwix unusual"><h2>What stands out</h2><li>Download Wikipedia and other libraries as a single file to read offline</li><li>Run by a Swiss non-profit that publishes audited accounts</li><li>A download is a snapshot, so it goes stale</li></ul>
       <div class="visit"><a class="btn" href="https://kiwix.org" target="_blank" rel="noopener">Visit Kiwix <span aria-hidden="true">↗</span></a></div>
       <details class="badge-ask"><summary>Do you make Kiwix? Get the badge for your site</summary>
@@ -526,6 +562,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
     <div class="foot-links">
       <a href="/how-we-score/">How we score</a>
       <a href="/benchmarks/">Benchmarks</a>
+      <a href="/big-tech-scores/">Big tech, scored</a>
       <a href="/compare/">Compare</a>
       <a href="/improve-my-conviviality-score/">Improve your score</a>
       <a href="/for-agents/">For AI agents</a>
@@ -543,7 +580,7 @@ try { var saved = localStorage.getItem("tfc-theme"); if (saved === "dark" || sav
   </div>
 </footer>
 
-<script src="/assets/app.5b308d0bce.js"></script>
+<script src="/assets/app.20c0167fa1.js"></script>
 
 
 
